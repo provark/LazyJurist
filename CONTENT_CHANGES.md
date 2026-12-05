@@ -2,7 +2,7 @@
 
 ## Recent Supreme Court
 
-Four cards were corrected and twelve were added (`recentScotus-031` to `recentScotus-042`), bringing the bank to 182 motions. The review checked the track against the Court's October 2025 Term; two 2026 decisions required updates, and eight cards cover major decisions from that Term. Those eight were drafted from the Court's syllabi and then re-checked against them. Reporter citations for 2025–2026 cases were taken from the Court's preliminary prints.
+Four cards were corrected and fourteen were added (`recentScotus-031` to `recentScotus-044`), bringing the bank to 184 motions. The review checked the track against the Court's October 2025 Term; two 2026 decisions required updates, and ten cards cover major decisions from that Term. Those eight were drafted from the Court's syllabi and then re-checked against them. Reporter citations for 2025–2026 cases were taken from the Court's preliminary prints.
 
 | Stable ID | Change |
 |---|---|
@@ -22,6 +22,8 @@ Four cards were corrected and twelve were added (`recentScotus-031` to `recentSc
 | recentScotus-040 | New: party coordinated-expenditure limits (*NRSC v. FEC*, 609 U.S. 908 (2026)). |
 | recentScotus-041 | New: at-will removal of FTC commissioners (*Trump v. Slaughter*, 609 U.S. 422 (2026)). |
 | recentScotus-042 | New: Google Location History is a search (*Chatrie v. United States*, 609 U.S. 605 (2026)). |
+| recentScotus-043 | New: Federal Reserve Governor removal and stay (*Trump v. Cook*, 609 U.S. 528 (2026)). Proposed by the second AI review; explanation corrected to the statutory ground. |
+| recentScotus-044 | New: conversion-therapy ban as applied to talk therapy (*Chiles v. Salazar*, 607 U.S. 627 (2026)). Proposed by the second AI review; citation corrected. |
 
 The website and app disclaimers now refer to authority as of mid-2026.
 

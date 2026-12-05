@@ -7121,6 +7121,80 @@ const TRACKS = {
           }
         ],
         "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Stay Injunction — Removal of Federal Reserve Governor",
+        "difficulty": "hard",
+        "party": "government",
+        "flavor": "The President purports to fire a member of the Federal Reserve Board of Governors 'for cause' based on unproven accusations, without giving her notice of the charges or an opportunity to respond. A district court preliminarily enjoins her removal. The government moves to stay the injunction, arguing that the President's cause determination is unreviewable and that courts cannot order an officer kept in place pending litigation.",
+        "explanation": "Trump v. Cook denied the stay. A Governor's for-cause protection is consistent with the Constitution, courts may review whether cause exists, and equity may protect an incumbent pending litigation. Deciding on statutory grounds, the Court held that a fixed-term officer removable only for cause is entitled to notice and some opportunity to respond before removal; it did not reach the constitutional due-process claim.",
+        "citation": "Trump v. Cook, 609 U.S. 528 (2026); 12 U.S.C. § 242",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "injunction stayed; removal takes effect",
+          "deny": "stay denied; governor remains"
+        },
+        "consequence": {
+          "grant": "The Governor is removed pending appeal despite receiving no notice or chance to respond.",
+          "deny": "Stay denied. The Governor remains in office while her removal challenge proceeds."
+        },
+        "repEffect": {
+          "grant": -16,
+          "deny": 13
+        },
+        "id": "recentScotus-043",
+        "legacyTitles": [
+          "Motion to Stay Injunction — Removal of Federal Reserve Governor"
+        ],
+        "topic": "fedPower",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 528",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r63_e2pg.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Preliminary Injunction — Talk-Therapy Viewpoint Restriction",
+        "difficulty": "medium",
+        "party": "counselor",
+        "flavor": "A state bars licensed counselors from providing therapy to minors that attempts to change their sexual orientation or gender identity, while expressly permitting counseling that supports identity exploration or gender transition. A counselor whose practice consists only of voluntary talk therapy moves for a preliminary injunction under the First Amendment. The state defends the law solely as a regulation of professional conduct subject to rational-basis review.",
+        "explanation": "Chiles v. Salazar held that applying such a law to talk therapy regulates speech based on viewpoint, not professional conduct, and that courts must apply rigorous First Amendment scrutiny rather than rational-basis review. Viewpoint discrimination almost never survives that scrutiny, and the state has offered no other justification, so the counselor is likely to succeed.",
+        "citation": "Chiles v. Salazar, 607 U.S. 627 (2026); U.S. Const. amend. I",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "enforcement enjoined as applied",
+          "deny": "ban enforced against talk therapy"
+        },
+        "consequence": {
+          "grant": "Enforcement against the counselor's talk therapy is preliminarily enjoined.",
+          "deny": "A viewpoint-based restriction on counseling speech is upheld under rational-basis review the Court rejected."
+        },
+        "repEffect": {
+          "grant": 11,
+          "deny": -14
+        },
+        "id": "recentScotus-044",
+        "legacyTitles": [
+          "Motion for Preliminary Injunction — Talk-Therapy Viewpoint Restriction"
+        ],
+        "topic": "firstA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 607 U.S. 627",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/607us2r24_4315.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
       }
     ]
   },

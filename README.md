@@ -33,8 +33,8 @@ Flag a motion during play or from the review screen. Pre-ruling feedback does no
 | Criminal Procedure | 35 |
 | Civil Procedure | 32 |
 | Constitutional Law | 37 |
-| Recent Supreme Court | 42 |
-| Total | 182 |
+| Recent Supreme Court | 44 |
+| Total | 184 |
 
 Recent Supreme Court answers stay balanced between Grant and Deny, within one card overall and at each difficulty. Seven motions were reframed from the opposing party's procedural position to improve balance; the underlying legal holdings were not inverted. See [CONTENT_CHANGES.md](CONTENT_CHANGES.md).
 
