@@ -66,7 +66,8 @@ Open `http://127.0.0.1:4173`. A Python static server also works; use the exact `
 - `core.js`: scoring, sampling, and persistent progress
 - `app.js`: interface, timers, keyboard/swipe input, review, and feedback
 - `Background_image_2.webp`: courtroom background
-- `manifest.webmanifest` and `icons/`: name, colours, and icons for a home-screen install
+- `manifest.webmanifest`: name, colours, and icons for a home-screen install
+- `brand/`: logo, favicon, and app icons from the LazyJurist brand kit. SVG fills match the site's `#00ff41` green and `#080c08` background; the PNG icons are as delivered. The kit's source folder (`lazyjurist-brand-kit/`) is kept locally and not committed.
 - `sw.js`: service worker that keeps the game playable offline
 - `fonts/`: bundled VT323 and Press Start 2P fonts with their Open Font License texts
 

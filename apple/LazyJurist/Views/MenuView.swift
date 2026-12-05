@@ -10,10 +10,13 @@ struct MenuView: View {
         ScrollView {
             VStack(spacing: 24) {
                 VStack(spacing: 8) {
-                    Text("// LAZYJURIST //")
-                        .juristFont(.display)
-                        .foregroundStyle(Palette.green)
-                        .shadow(color: Palette.green, radius: 8)
+                    // The brand logo already contains the // LAZYJURIST // wordmark.
+                    Image(.logo)
+                        .resizable()
+                        .scaledToFit()
+                        .frame(maxWidth: 280)
+                        .shadow(color: Palette.green.opacity(model.readableTheme ? 0 : 0.45), radius: 6)
+                        .accessibilityLabel("LazyJurist")
                         .accessibilityAddTraits(.isHeader)
                     Text("SELECT PRACTICE AREA")
                         .juristFont(.label)
