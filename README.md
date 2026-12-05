@@ -29,14 +29,24 @@ Flag a motion during play or from the review screen. Pre-ruling feedback does no
 
 | Track | Motions |
 |---|---:|
-| Evidence | 32 |
-| Criminal Procedure | 32 |
-| Civil Procedure | 28 |
-| Constitutional Law | 33 |
-| Recent Supreme Court | 30 |
-| Total | 155 |
+| Evidence | 36 |
+| Criminal Procedure | 35 |
+| Civil Procedure | 32 |
+| Constitutional Law | 37 |
+| Recent Supreme Court | 42 |
+| Total | 182 |
 
-Recent Supreme Court has five Grant and five Deny answers at each difficulty. Seven motions were reframed from the opposing party's procedural position to improve balance; the underlying legal holdings were not inverted. See [CONTENT_CHANGES.md](CONTENT_CHANGES.md).
+Recent Supreme Court answers stay balanced between Grant and Deny, within one card overall and at each difficulty. Seven motions were reframed from the opposing party's procedural position to improve balance; the underlying legal holdings were not inverted. See [CONTENT_CHANGES.md](CONTENT_CHANGES.md).
+
+### Editing the motion bank
+
+`data.js` is the only copy of the motion bank. The website loads it directly and the Apple app converts it on every build, so an edit there reaches both.
+
+- Never change or reuse a motion `id`; progress is stored under it. When retitling a card, keep the old title in `legacyTitles`.
+- New motions take the next number in their track (for example `civPro-033`). Topics come from `TOPICS` at the end of the file.
+- Record substantive edits in [CONTENT_CHANGES.md](CONTENT_CHANGES.md) and set `contentUpdated` on the card.
+- `npm test` checks every card's fields, topics, links, and scoring; card counts are not fixed, so adding motions needs no test changes.
+- For legal review, `python3 tools/export_review.py data.js review` writes Markdown files with review instructions and a template for new motions. The `review/` folder is not committed.
 
 ## Run locally
 
@@ -62,6 +72,10 @@ Open `http://127.0.0.1:4173`. A Python static server also works; use the exact `
 
 Publish all of these together, with `sw.js` at the site root. Keep the existing `Index.html` entry point and hosting route. This revision does not replace the deployment provider or add a build requirement. Node and Playwright are used only for development and tests.
 
+## Apple app
+
+`apple/LazyJurist.xcodeproj` is a native SwiftUI version of the game for iPhone, iPad, and Mac (iOS 18 / macOS 15 or later). Its "Generate Motion Bank" build phase runs `tools/convert_data.py` to write `motions.json` from `data.js` into the app bundle. Open the project in Xcode, choose a team under Signing & Capabilities, and run. Unit tests (Product › Test) mirror `tests/core.test.cjs`.
+
 ## Checks
 
 Core tests require only Node.js 22 or later:
@@ -86,6 +100,6 @@ Keep each motion's `id` permanent. Preserve `legacyTitles` so progress from the 
 
 ## Legal accuracy
 
-The game was created with assistance from Claude Code, Codex, and Gemini. It simplifies some close questions for gameplay and is not legal advice. The original bank was intended to reflect authority through 2025; adding source links does not certify that every card is current or legally complete.
+The game was created with assistance from Claude Code, Codex, and Gemini. It simplifies some close questions for gameplay and is not legal advice. The original bank was intended to reflect authority through 2025, and the December 2026 review checked every track against decisions through the Supreme Court's October 2025 Term; adding source links does not certify that every card is current or legally complete.
 
 `lastReviewed` remains null and the interface says **Substantive review pending** until a documented substantive review is completed. The revised motions have source references and content-edit dates, which are distinct from a full legal review. Use the flag button when an explanation, citation, or ruling needs correction.
