@@ -17,10 +17,12 @@ test('switch tracks after ruling and prevent skipping or stale feedback',async({
   await start(page);await experts(page);await answer(page);
   await page.getByRole('button',{name:'← MENU',exact:true}).click();
   await page.getByRole('button',{name:/^Pleading ·/}).click();
+  // Docket length follows the bank, so adding Pleading motions needs no test edit.
+  const pleading=`CASE 1 OF ${Math.min(10,TRACKS.civPro.motions.filter(m=>m.topic==='pleading').length)}`;
   await expect(page.locator('#consequence')).toBeHidden();
-  await expect(page.locator('#caseCounter')).toHaveText('CASE 1 OF 3');
+  await expect(page.locator('#caseCounter')).toHaveText(pleading);
   await page.evaluate(()=>advanceMotion());
-  await expect(page.locator('#caseCounter')).toHaveText('CASE 1 OF 3');
+  await expect(page.locator('#caseCounter')).toHaveText(pleading);
   await page.keyboard.press('ArrowLeft');
   await expect(page.locator('#resultHeading')).toBeVisible();
 });
