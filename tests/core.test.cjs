@@ -49,7 +49,7 @@ test('legacy title history migrates without deleting unrelated coverage on repla
   const store=storage({'judge9:seen:evidence':JSON.stringify([...experts,hearsay].map(m=>m.title))});
   const p=J.createProgress(store,motions);
   J.sampleDeck(experts,p.seen());
-  assert.equal(p.summary([...experts,hearsay]).seen,3);
+  assert.equal(p.summary([...experts,hearsay]).seen,experts.length+1);
   assert.ok(J.createProgress(store,motions).seen().has(hearsay.id));
 });
 test('renamed motions retain coverage through legacy aliases',()=>{
