@@ -6,8 +6,10 @@ const motions=Object.entries(TRACKS).flatMap(([k,t])=>t.motions.map(m=>({...m,_s
 function storage(seed={}) { const map=new Map(Object.entries(seed)); return {getItem:k=>map.get(k)||null,setItem:(k,v)=>map.set(k,v)}; }
 const random=()=>.37;
 
-test('all 155 motions have permanent unique IDs, valid metadata, options, links and scoring',()=>{
-  assert.equal(motions.length,155); assert.equal(new Set(motions.map(m=>m.id)).size,155);
+test('every motion has a permanent unique ID, valid metadata, options, links and scoring',()=>{
+  // Counts are not pinned so adding motions needs no test edits.
+  for(const [k,t] of Object.entries(TRACKS))if(k!=='mixed')assert.ok(t.motions.length>=10,k);
+  assert.equal(new Set(motions.map(m=>m.id)).size,motions.length);
   for(const m of motions){
     for(const key of ['id','title','flavor','explanation','citation','party','jurisdiction'])assert.ok(typeof m[key]==='string'&&m[key].length,m.id+': '+key);
     assert.ok(TOPICS[m._srcTrack].some(t=>t.key===m.topic),m.id);
@@ -15,8 +17,11 @@ test('all 155 motions have permanent unique IDs, valid metadata, options, links 
     assert.equal(m.ambiguous,m.correctRuling==='either');
     if(m.ambiguous)assert.ok(m.ambiguityReason);
     assert.ok(m.lastReviewed===null||/^\d{4}-\d{2}-\d{2}$/.test(m.lastReviewed));
+    assert.ok(new RegExp(`^${m._srcTrack}-\\d{3}$`).test(m.id),m.id);
     assert.ok(m.legacyTitles.length); assert.ok(m.authorities.length,m.id);
-    for(const a of m.authorities){const url=new URL(a.url);assert.equal(url.protocol,'https:');assert.ok(!url.href.includes('undefined'));}
+    for(const a of m.authorities){const url=new URL(a.url);assert.equal(url.protocol,'https:');assert.ok(!url.href.includes('undefined'));
+      // Cornell serves amendments at /constitution/first_amendment; /constitution/amendment1 is a 404.
+      assert.ok(!/\/constitution\/amendment\d/.test(url.pathname),m.id+': '+a.url);}
     for(const d of ['grant','deny']){
       assert.ok(m.ruling[d]&&m.consequence[d]);
       assert.equal(Math.sign(m.repEffect[d]),m.ambiguous||d===m.correctRuling?1:-1,m.id);
@@ -44,7 +49,7 @@ test('legacy title history migrates without deleting unrelated coverage on repla
   const store=storage({'judge9:seen:evidence':JSON.stringify([...experts,hearsay].map(m=>m.title))});
   const p=J.createProgress(store,motions);
   J.sampleDeck(experts,p.seen());
-  assert.equal(p.summary([...experts,hearsay]).seen,3);
+  assert.equal(p.summary([...experts,hearsay]).seen,experts.length+1);
   assert.ok(J.createProgress(store,motions).seen().has(hearsay.id));
 });
 test('renamed motions retain coverage through legacy aliases',()=>{
@@ -104,8 +109,10 @@ test('authority halves base loss; overtime adds separately and correct rulings c
   assert.equal(r.result.earnedDelta,Math.ceil(m.repEffect[d]/2)-2);
   const good=J.scoreRuling(J.initialState(),m,m.correctRuling,5000,'challenge'); assert.equal(good.rep,50);
 });
-test('recent Supreme Court bank is balanced without changing bank size',()=>{
-  assert.equal(TRACKS.recentScotus.motions.filter(m=>m.correctRuling==='grant').length,15);
-  assert.equal(TRACKS.recentScotus.motions.filter(m=>m.correctRuling==='deny').length,15);
-  for(const d of ['easy','medium','hard'])assert.equal(TRACKS.recentScotus.motions.filter(m=>m.difficulty===d&&m.correctRuling==='grant').length,5);
+test('recent Supreme Court answers stay balanced between Grant and Deny',()=>{
+  // Within one, overall and per difficulty, so a single new card never breaks the build.
+  const gap=ms=>Math.abs(ms.filter(m=>m.correctRuling==='grant').length-ms.filter(m=>m.correctRuling==='deny').length);
+  const bank=TRACKS.recentScotus.motions;
+  assert.ok(gap(bank)<=1);
+  for(const d of ['easy','medium','hard'])assert.ok(gap(bank.filter(m=>m.difficulty===d))<=1,d);
 });

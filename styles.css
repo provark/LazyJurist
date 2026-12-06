@@ -886,6 +886,11 @@
       font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
       font-size: 24px; font-weight: 700; letter-spacing: 1px; text-shadow: none;
     }
+
+    /* Brand logo in place of the text title; the image already contains the wordmark. */
+    .selector-logo { line-height: 0; text-shadow: none; }
+    .selector-logo img { display: block; width: min(280px, 100%); height: auto; margin: 0 auto; }
+    body:not(.theme-readable) .selector-logo img { filter: drop-shadow(0 0 6px rgba(0,255,65,0.45)); }
     body.theme-readable .selector-sub { font-size: 15px; letter-spacing: 2px; color: #7ecc7e; }
     body.theme-readable .selector-note {
       font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;

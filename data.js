@@ -669,8 +669,8 @@ const TRACKS = {
       {
         "title": "Motion to Exclude Habit Evidence",
         "difficulty": "medium",
-        "party": "defendant",
-        "flavor": "In a motor-vehicle case, plaintiff offers testimony from three coworkers that defendant, over seven years of daily commuting, has a routine practice of checking his blind spot before every lane change — to corroborate plaintiff's account. Defendant moves to exclude the habit testimony as improper character evidence.",
+        "party": "plaintiff",
+        "flavor": "In a motor-vehicle case, defendant offers testimony from three coworkers that, over seven years of daily commuting, he has a routine practice of checking his blind spot before every lane change — to show he did so before the collision. Plaintiff moves to exclude the habit testimony as improper character evidence.",
         "explanation": "Evidence of a person's habit or an organization's routine practice may be admitted to prove that on a particular occasion the person acted in conformity with that habit or practice.",
         "citation": "Fed. R. Evid. 406",
         "correctRuling": "deny",
@@ -700,7 +700,8 @@ const TRACKS = {
             "label": "Evidence Rule 406",
             "url": "https://www.law.cornell.edu/rules/fre/rule_406"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Exclude Extrinsic Evidence of Prior Act",
@@ -847,7 +848,7 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Strike Expert — Untested Methodology",
+        "title": "Motion to Strike Expert — Proprietary Reconstruction Model",
         "difficulty": "hard",
         "party": "defendant",
         "flavor": "Plaintiff's accident-reconstruction expert uses a proprietary software model he developed himself. The model has never been peer-reviewed, its error rate is unknown, and it is not generally accepted in the reconstruction community.",
@@ -868,7 +869,8 @@ const TRACKS = {
         },
         "id": "evidence-024",
         "legacyTitles": [
-          "Motion to Strike Expert — Untested Methodology"
+          "Motion to Strike Expert — Untested Methodology",
+          "Motion to Strike Expert — Proprietary Reconstruction Model"
         ],
         "topic": "experts",
         "jurisdiction": "U.S. federal",
@@ -884,7 +886,8 @@ const TRACKS = {
             "label": "Opinion · 526 U.S. 137",
             "url": "https://www.law.cornell.edu/supremecourt/text/526/137"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Quash — Work Product Doctrine",
@@ -927,7 +930,7 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Admit Prior Consistent Statement — Timing Flaw",
+        "title": "Motion to Admit Prior Consistent Statement — After Retaining Counsel",
         "difficulty": "hard",
         "party": "prosecution",
         "flavor": "Defense argues the witness invented her story for personal gain. The prosecution offers a statement the witness made three days AFTER she had already retained a personal-injury attorney in connection with the same events.",
@@ -948,7 +951,8 @@ const TRACKS = {
         },
         "id": "evidence-026",
         "legacyTitles": [
-          "Motion to Admit Prior Consistent Statement — Timing Flaw"
+          "Motion to Admit Prior Consistent Statement — Timing Flaw",
+          "Motion to Admit Prior Consistent Statement — After Retaining Counsel"
         ],
         "topic": "hearsay",
         "jurisdiction": "U.S. federal",
@@ -964,7 +968,8 @@ const TRACKS = {
             "label": "Evidence Rule 801",
             "url": "https://www.law.cornell.edu/rules/fre/rule_801"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Admit Prior Sexual Assault — Rule 413",
@@ -1118,7 +1123,7 @@ const TRACKS = {
         "title": "Motion to Limit Cross-Examination Scope",
         "difficulty": "medium",
         "ambiguous": true,
-        "party": "defendant",
+        "party": "plaintiff",
         "flavor": "On direct examination, the witness testified only about events on a single day. Defense seeks to cross-examine on a broader six-month period leading up to that day, arguing the context is necessary to challenge credibility. Plaintiff objects the cross exceeds the scope of direct.",
         "explanation": "Courts have broad discretion over the scope of cross-examination. Whether a broader chronological context is within the 'subject matter of direct examination' is genuinely fact-specific, and courts reach different outcomes on similar records.",
         "citation": "Fed. R. Evid. 611(b)",
@@ -1148,7 +1153,8 @@ const TRACKS = {
             "label": "Evidence Rule 611",
             "url": "https://www.law.cornell.edu/rules/fre/rule_611"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Admit Public Records — Police Report Findings",
@@ -1189,6 +1195,170 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/rules/fre/rule_803"
           }
         ]
+      },
+      {
+        "title": "Motion to Exclude Substitute Lab Analyst's Testimony",
+        "difficulty": "hard",
+        "party": "defendant",
+        "flavor": "In a federal drug prosecution, the crime-lab analyst who tested the seized powder left the agency before trial. Her notes and report were prepared at police request for use in the prosecution. The government calls a different analyst from the same lab, who did not observe or participate in the testing, to testify to her own opinion that the substance was methamphetamine based on the absent analyst's notes and report. Defense moves to exclude the testimony.",
+        "explanation": "A lab report prepared for use at trial is testimonial. When an expert relays an absent analyst's testimonial statements to support her opinion, and those statements support the opinion only if true, they are offered for their truth and barred by the Confrontation Clause absent unavailability and a prior opportunity for cross-examination.",
+        "citation": "Smith v. Arizona, 602 U.S. 779 (2024); Bullcoming v. New Mexico, 564 U.S. 647 (2011); Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009); U.S. Const. amend. VI",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "testimony excluded",
+          "deny": "testimony admitted"
+        },
+        "consequence": {
+          "grant": "The substitute analyst cannot relay the absent analyst's testing results to prove the substance's identity.",
+          "deny": "The jury hears the absent analyst's lab findings through a witness the defense cannot meaningfully cross-examine on the testing."
+        },
+        "repEffect": {
+          "grant": 12,
+          "deny": -15
+        },
+        "id": "evidence-033",
+        "legacyTitles": [
+          "Motion to Exclude Substitute Lab Analyst's Testimony"
+        ],
+        "topic": "hearsay",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 602 U.S. 779",
+            "url": "https://www.law.cornell.edu/supremecourt/text/22-899"
+          },
+          {
+            "label": "Opinion · 564 U.S. 647",
+            "url": "https://supreme.justia.com/cases/federal/us/564/647/"
+          },
+          {
+            "label": "Opinion · 557 U.S. 305",
+            "url": "https://www.law.cornell.edu/supremecourt/text/07-591"
+          },
+          {
+            "label": "Constitution · Amendment VI",
+            "url": "https://www.law.cornell.edu/constitution/sixth_amendment"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Exclude Expert Testimony on Drug Couriers",
+        "difficulty": "hard",
+        "party": "defendant",
+        "flavor": "Defendant is charged with knowingly importing methamphetamine hidden in her car doors. The government offers a Homeland Security agent as an expert to testify that, in his experience, most drug-trafficking organizations do not entrust large quantities of narcotics to unknowing couriers. Defense moves to exclude the testimony as an impermissible opinion on defendant's mental state.",
+        "explanation": "Rule 704(b) bars an expert in a criminal case from stating an opinion about whether the defendant herself had a required mental state, but it does not bar testimony that most people in a group share a mental state, leaving the ultimate inference about the defendant to the jury.",
+        "citation": "Fed. R. Evid. 704(b); Diaz v. United States, 602 U.S. 526 (2024)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "testimony excluded",
+          "deny": "testimony admitted"
+        },
+        "consequence": {
+          "grant": "The government is barred from offering general expert testimony about how trafficking organizations use couriers.",
+          "deny": "The agent testifies about what most trafficking organizations do, and the jury decides whether the defendant herself knew the drugs were there."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 12
+        },
+        "id": "evidence-034",
+        "legacyTitles": [
+          "Motion to Exclude Expert Testimony on Drug Couriers"
+        ],
+        "topic": "experts",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Evidence Rule 704",
+            "url": "https://www.law.cornell.edu/rules/fre/rule_704"
+          },
+          {
+            "label": "Opinion · 602 U.S. 526",
+            "url": "https://www.law.cornell.edu/supremecourt/text/23-14"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Exclude Offer to Pay Medical Expenses",
+        "difficulty": "easy",
+        "party": "defendant",
+        "flavor": "Minutes after a grocery-store slip-and-fall, the store manager rushed over and told the injured shopper, 'We'll cover your ER bill.' At the negligence trial, plaintiff seeks to introduce the manager's offer as proof that the store was at fault. Defendant moves to exclude the offer.",
+        "explanation": "Evidence of furnishing, promising to pay, or offering to pay medical, hospital, or similar expenses resulting from an injury is inadmissible to prove liability for the injury.",
+        "citation": "Fed. R. Evid. 409",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "offer excluded",
+          "deny": "offer admitted"
+        },
+        "consequence": {
+          "grant": "The manager's offer to cover emergency medical costs is kept from the jury.",
+          "deny": "The jury may treat an immediate offer to help with medical bills as an admission of negligence."
+        },
+        "repEffect": {
+          "grant": 10,
+          "deny": -12
+        },
+        "id": "evidence-035",
+        "legacyTitles": [
+          "Motion to Exclude Offer to Pay Medical Expenses"
+        ],
+        "topic": "relevance",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Evidence Rule 409",
+            "url": "https://www.law.cornell.edu/rules/fre/rule_409"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Exclude Financial Summary Chart",
+        "difficulty": "medium",
+        "party": "defendant",
+        "flavor": "In a complex embezzlement trial, the government offers a two-page chart summarizing 14,000 bank and payroll records to show the flow of funds. The records are themselves admissible business records, and the government made all of them available to the defense months before trial, though it does not seek to admit them all into evidence. Defense moves to exclude the chart because the underlying records are not in evidence.",
+        "explanation": "Under Rule 1006, a summary, chart, or calculation may be admitted as evidence to prove the content of voluminous admissible records that cannot be conveniently examined in court, whether or not the underlying records have been admitted, so long as they were made available to the other party.",
+        "citation": "Fed. R. Evid. 1006",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "chart excluded",
+          "deny": "chart admitted"
+        },
+        "consequence": {
+          "grant": "The government is forced to walk the jury through thousands of individual records unnecessarily.",
+          "deny": "The summary chart is admitted, and the defense may challenge its accuracy using the underlying records."
+        },
+        "repEffect": {
+          "grant": -12,
+          "deny": 10
+        },
+        "id": "evidence-036",
+        "legacyTitles": [
+          "Motion to Exclude Financial Summary Chart"
+        ],
+        "topic": "authentication",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Evidence Rule 1006",
+            "url": "https://www.law.cornell.edu/rules/fre/rule_1006"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
       }
     ]
   },
@@ -1233,7 +1403,7 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment IV",
-            "url": "https://www.law.cornell.edu/constitution/amendment4"
+            "url": "https://www.law.cornell.edu/constitution/fourth_amendment"
           }
         ]
       },
@@ -1382,10 +1552,10 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Dismiss — Right to Counsel Denied",
+        "title": "Motion to Vacate Conviction — Uncounseled Felony Trial",
         "difficulty": "easy",
         "party": "defendant",
-        "flavor": "Defendant was charged with felony fraud and appeared for trial unrepresented. The record shows he requested appointed counsel, the request was never ruled on, and no waiver was obtained before trial proceeded.",
+        "flavor": "Defendant was charged with felony fraud and appeared for trial unrepresented. The record shows he requested appointed counsel, the request was never ruled on, and no waiver was obtained before trial proceeded. He was convicted and now moves to vacate the conviction.",
         "explanation": "Indigent defendants facing felony charges have a Sixth Amendment right to appointed counsel. Proceeding to trial without a knowing and voluntary waiver is constitutional error.",
         "citation": "Gideon v. Wainwright, 372 U.S. 335 (1963)",
         "correctRuling": "grant",
@@ -1403,7 +1573,8 @@ const TRACKS = {
         },
         "id": "crimPro-006",
         "legacyTitles": [
-          "Motion to Dismiss — Right to Counsel Denied"
+          "Motion to Dismiss — Right to Counsel Denied",
+          "Motion to Vacate Conviction — Uncounseled Felony Trial"
         ],
         "topic": "sixthA",
         "jurisdiction": "U.S. federal",
@@ -1415,7 +1586,8 @@ const TRACKS = {
             "label": "Opinion · 372 U.S. 335",
             "url": "https://www.law.cornell.edu/supremecourt/text/372/335"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Suppress — Warrantless Vehicle Search (Carroll)",
@@ -1481,7 +1653,7 @@ const TRACKS = {
         "legacyTitles": [
           "Motion to Suppress — Terry Frisk Beyond Weapons"
         ],
-        "topic": "fifthA",
+        "topic": "fourthA",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
         "ambiguous": false,
@@ -1495,7 +1667,8 @@ const TRACKS = {
             "label": "Opinion · 508 U.S. 366",
             "url": "https://www.law.cornell.edu/supremecourt/text/508/366"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Suppress — Good Faith Exception",
@@ -1575,7 +1748,7 @@ const TRACKS = {
         "party": "defendant",
         "flavor": "Defendant was acquitted of armed robbery of a convenience store. Prosecutors have now refiled charges for 'theft by force' under a different statutory section. The new charge requires no element beyond the robbery offense tried in the first case.",
         "explanation": "Two offenses are the 'same' for double jeopardy purposes unless each requires proof of an element the other does not. Recharging a same offense or lesser-included offense under a new label does not avoid the bar.",
-        "citation": "Blockburger v. United States, 284 U.S. 299 (1932); Gamble v. United States, 587 U.S. 678 (2019); U.S. Const. amend. V",
+        "citation": "Blockburger v. United States, 284 U.S. 299 (1932); Brown v. Ohio, 432 U.S. 161 (1977); U.S. Const. amend. V",
         "correctRuling": "grant",
         "ruling": {
           "grant": "prosecution barred",
@@ -1604,14 +1777,15 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/284/299"
           },
           {
-            "label": "Opinion · 587 U.S. 678",
-            "url": "https://www.law.cornell.edu/supremecourt/text/17-646"
+            "label": "Opinion · 432 U.S. 161",
+            "url": "https://www.law.cornell.edu/supremecourt/text/432/161"
           },
           {
             "label": "Constitution · Amendment V",
-            "url": "https://www.law.cornell.edu/constitution/amendment5"
+            "url": "https://www.law.cornell.edu/constitution/fifth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Suppress Stop — Flight in High-Crime Area",
@@ -1653,8 +1827,8 @@ const TRACKS = {
         "title": "Motion to Suppress — Thermal Imaging of Home",
         "difficulty": "medium",
         "party": "defendant",
-        "flavor": "Without a warrant, federal agents parked across the street from defendant's house and used a thermal-imaging device to detect unusual heat patterns consistent with marijuana cultivation. The imagery formed the basis for a search warrant.",
-        "explanation": "Using sense-enhancing technology to gather information about the interior of a home that could not otherwise be obtained without physical intrusion constitutes a Fourth Amendment search.",
+        "flavor": "Without a warrant, federal agents parked across the street from defendant's house and used a thermal-imaging device, a technology not in general public use, to detect unusual heat patterns consistent with marijuana cultivation. The imagery formed the basis for a search warrant.",
+        "explanation": "Using sense-enhancing technology not in general public use to gather information about the interior of a home that could not otherwise be obtained without physical intrusion constitutes a Fourth Amendment search.",
         "citation": "Kyllo v. United States, 533 U.S. 27 (2001)",
         "correctRuling": "grant",
         "ruling": {
@@ -1683,7 +1857,8 @@ const TRACKS = {
             "label": "Opinion · 533 U.S. 27",
             "url": "https://www.law.cornell.edu/supremecourt/text/533/27"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Dismiss — Speedy Trial",
@@ -1721,7 +1896,7 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment VI",
-            "url": "https://www.law.cornell.edu/constitution/amendment6"
+            "url": "https://www.law.cornell.edu/constitution/sixth_amendment"
           }
         ]
       },
@@ -1767,7 +1942,7 @@ const TRACKS = {
         "party": "prosecution",
         "flavor": "Investigators obtained 127 days of defendant's cell-site location information from his wireless carrier using only a court order supported by 'specific and articulable facts' — not a warrant supported by probable cause. Prosecution moves to admit the CSLI at trial.",
         "explanation": "Comprehensive historical cell-site location information is subject to a reasonable expectation of privacy. The government must generally obtain a warrant supported by probable cause to access it — the third-party doctrine does not supply the answer.",
-        "citation": "Carpenter v. United States, 138 S. Ct. 2206 (2018)",
+        "citation": "Carpenter v. United States, 585 U.S. 296 (2018)",
         "correctRuling": "deny",
         "ruling": {
           "grant": "CSLI admitted",
@@ -1795,7 +1970,8 @@ const TRACKS = {
             "label": "Carpenter opinion",
             "url": "https://www.law.cornell.edu/supremecourt/text/16-402"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion in Limine — Admit Drugs Found After Dog Sniff",
@@ -1834,7 +2010,7 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Exclude Batson Challenge — Peremptory Strike",
+        "title": "Batson Objection — Peremptory Strikes of Black Jurors",
         "difficulty": "medium",
         "party": "defendant",
         "flavor": "The prosecution used peremptory challenges to strike all four Black jurors from the venire. Defense made a Batson objection. Prosecution offered one line: 'I just didn't get a good feeling from them' — nothing specific, no juror-specific questions or answers cited.",
@@ -1855,7 +2031,8 @@ const TRACKS = {
         },
         "id": "crimPro-018",
         "legacyTitles": [
-          "Motion to Exclude Batson Challenge — Peremptory Strike"
+          "Motion to Exclude Batson Challenge — Peremptory Strike",
+          "Batson Objection — Peremptory Strikes of Black Jurors"
         ],
         "topic": "trialAndPlea",
         "jurisdiction": "U.S. federal",
@@ -1867,13 +2044,14 @@ const TRACKS = {
             "label": "Opinion · 476 U.S. 79",
             "url": "https://www.law.cornell.edu/supremecourt/text/476/79"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
-        "title": "Motion to Admit Suppressed Statement for Impeachment",
+        "title": "Motion to Exclude Suppressed Statement From Impeachment",
         "difficulty": "medium",
         "party": "defendant",
-        "flavor": "Defendant's statement was suppressed because Miranda warnings were never given. Defendant then took the stand and testified to a version of events directly contradicting the suppressed statement. Prosecution seeks to use the suppressed statement on cross to impeach him.",
+        "flavor": "Defendant's statement, given voluntarily and without coercion, was suppressed from the prosecution's case-in-chief because Miranda warnings were never given. Defendant then took the stand and testified to a version of events directly contradicting it. The prosecution seeks to use the statement on cross to impeach him, and defendant moves to exclude it.",
         "explanation": "A statement taken in violation of Miranda (though voluntary) is inadmissible in the prosecution's case-in-chief but may still be used to impeach the defendant if he chooses to testify inconsistently.",
         "citation": "Harris v. New York, 401 U.S. 222 (1971)",
         "correctRuling": "deny",
@@ -1891,7 +2069,8 @@ const TRACKS = {
         },
         "id": "crimPro-019",
         "legacyTitles": [
-          "Motion to Admit Suppressed Statement for Impeachment"
+          "Motion to Admit Suppressed Statement for Impeachment",
+          "Motion to Exclude Suppressed Statement From Impeachment"
         ],
         "topic": "fifthA",
         "jurisdiction": "U.S. federal",
@@ -1903,7 +2082,8 @@ const TRACKS = {
             "label": "Opinion · 401 U.S. 222",
             "url": "https://www.law.cornell.edu/supremecourt/text/401/222"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Suppress — Ambiguous Miranda Invocation",
@@ -2059,7 +2239,7 @@ const TRACKS = {
         "party": "defendant",
         "flavor": "Officers chased an armed-robbery suspect into an apartment building. They heard screaming from a specific unit the suspect had just entered, kicked the door in without a warrant moments later, and arrested the suspect with a weapon still in hand.",
         "explanation": "Hot pursuit of a violent felon, combined with signs of immediate danger inside, can justify a warrantless entry. The urgency must be genuine — not manufactured — and the entry must be closely related to the emergency.",
-        "citation": "U.S. Const. amend. IV; exigent circumstances doctrine",
+        "citation": "Warden v. Hayden, 387 U.S. 294 (1967); Brigham City v. Stuart, 547 U.S. 398 (2006); U.S. Const. amend. IV",
         "correctRuling": "deny",
         "ruling": {
           "grant": "evidence suppressed",
@@ -2084,10 +2264,19 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 387 U.S. 294",
+            "url": "https://www.law.cornell.edu/supremecourt/text/387/294"
+          },
+          {
+            "label": "Opinion · 547 U.S. 398",
+            "url": "https://www.law.cornell.edu/supremecourt/text/05-502"
+          },
+          {
             "label": "Constitution · Amendment IV",
-            "url": "https://www.law.cornell.edu/constitution/amendment4"
+            "url": "https://www.law.cornell.edu/constitution/fourth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion for New Trial — Brady Violation",
@@ -2281,7 +2470,7 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment V",
-            "url": "https://www.law.cornell.edu/constitution/amendment5"
+            "url": "https://www.law.cornell.edu/constitution/fifth_amendment"
           }
         ]
       },
@@ -2310,20 +2499,21 @@ const TRACKS = {
         "legacyTitles": [
           "Motion to Reduce Bail — Prior Flight Record"
         ],
-        "topic": "sixthA",
+        "topic": "other",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
         "ambiguityReason": "Prior flight history is a substantial factor weighing against reduction, but changed circumstances — family stability, employment, passport surrender, and passage of time — create a genuine question of how much weight each side deserves.",
         "authorities": [
           {
             "label": "Constitution · Amendment VIII",
-            "url": "https://www.law.cornell.edu/constitution/amendment8"
+            "url": "https://www.law.cornell.edu/constitution/eighth_amendment"
           },
           {
             "label": "18 U.S.C. § 3142",
             "url": "https://www.law.cornell.edu/uscode/text/18/3142"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Recuse — Prior Prosecutorial Role",
@@ -2396,6 +2586,121 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/412/218"
           }
         ]
+      },
+      {
+        "title": "Motion to Suppress — Firearm Located Through Phone Search",
+        "difficulty": "medium",
+        "party": "defendant",
+        "flavor": "After arresting defendant, officers searched his phone without a warrant and found a text saying he had hidden a stolen firearm in a wooded park; they went to the spot and recovered it. When the phone was searched, a 150-person volunteer team was already conducting a systematic grid search of the park for the firearm and was within half a mile of it. The government proves the team would have found the firearm within hours.",
+        "explanation": "Under the inevitable discovery exception, evidence obtained through a constitutional violation is admissible if the prosecution proves by a preponderance of the evidence that it would ultimately have been discovered by lawful means. The ongoing grid search satisfies that standard even though the phone search was unlawful.",
+        "citation": "Nix v. Williams, 467 U.S. 431 (1984); Riley v. California, 573 U.S. 373 (2014)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "firearm suppressed",
+          "deny": "firearm admitted"
+        },
+        "consequence": {
+          "grant": "The firearm is excluded despite the ongoing lawful search that would have uncovered it.",
+          "deny": "The firearm is admitted under the inevitable discovery exception."
+        },
+        "repEffect": {
+          "grant": -12,
+          "deny": 10
+        },
+        "id": "crimPro-033",
+        "legacyTitles": [
+          "Motion to Suppress — Firearm Located Through Phone Search"
+        ],
+        "topic": "fourthA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 467 U.S. 431",
+            "url": "https://www.law.cornell.edu/supremecourt/text/467/431"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Suppress — Jailhouse Informant Statements",
+        "difficulty": "medium",
+        "party": "defendant",
+        "flavor": "After defendant was indicted for bank robbery and appointed counsel, federal agents recruited his cellmate as a paid informant and instructed him to engage defendant in conversation about the robbery. The cellmate actively questioned defendant about his role, and defendant made incriminating admissions without counsel present.",
+        "explanation": "Once the Sixth Amendment right to counsel attaches upon indictment, the government may not deliberately elicit incriminating statements from the accused in the absence of counsel, including through an undercover jailhouse informant who actively questions him.",
+        "citation": "Massiah v. United States, 377 U.S. 201 (1964); United States v. Henry, 447 U.S. 264 (1980)",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "statements suppressed",
+          "deny": "statements admitted"
+        },
+        "consequence": {
+          "grant": "The post-indictment admissions elicited by the government informant are excluded from the prosecution's case-in-chief.",
+          "deny": "The informant is permitted to testify to defendant's uncounseled admissions."
+        },
+        "repEffect": {
+          "grant": 10,
+          "deny": -12
+        },
+        "id": "crimPro-034",
+        "legacyTitles": [
+          "Motion to Suppress — Jailhouse Informant Statements"
+        ],
+        "topic": "sixthA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 377 U.S. 201",
+            "url": "https://www.law.cornell.edu/supremecourt/text/377/201"
+          },
+          {
+            "label": "Opinion · 447 U.S. 264",
+            "url": "https://www.law.cornell.edu/supremecourt/text/447/264"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Suppress — Unwarned Question About Missing Weapon",
+        "difficulty": "easy",
+        "party": "defendant",
+        "flavor": "An officer chased an armed-assault suspect into a crowded grocery store and apprehended him in an aisle. Noticing the suspect's empty shoulder holster, the officer immediately handcuffed him and asked, 'Where is the gun?' without giving Miranda warnings. Defendant nodded toward a shelf of cartons and said, 'The gun is over there.'",
+        "explanation": "Under the public safety exception to Miranda, police may ask questions reasonably prompted by an immediate concern for public safety — such as locating a discarded weapon in a public place — without first giving warnings.",
+        "citation": "New York v. Quarles, 467 U.S. 649 (1984)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "statement and gun suppressed",
+          "deny": "statement and gun admitted"
+        },
+        "consequence": {
+          "grant": "Both the defendant's response and the recovered firearm are excluded.",
+          "deny": "The defendant's response and the recovered firearm are admissible under the public safety exception."
+        },
+        "repEffect": {
+          "grant": -10,
+          "deny": 8
+        },
+        "id": "crimPro-035",
+        "legacyTitles": [
+          "Motion to Suppress — Unwarned Question About Missing Weapon"
+        ],
+        "topic": "fifthA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 467 U.S. 649",
+            "url": "https://www.law.cornell.edu/supremecourt/text/467/649"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
       }
     ]
   },
@@ -2445,20 +2750,20 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Dismiss — Plausible Claim Stated",
+        "title": "Motion to Dismiss — Fraud in Lender Calls",
         "difficulty": "easy",
         "party": "defendant",
-        "flavor": "Plaintiff's fraud complaint identifies the defendant company by name, specifies three misrepresentations made on particular dates in specific investor calls, names the plaintiff, and alleges resulting financial losses of $2.3 million.",
-        "explanation": "When a complaint provides specific factual allegations that make the asserted claim plausible, it survives a motion to dismiss even if the defendant disputes the facts.",
-        "citation": "Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007); Ashcroft v. Iqbal, 556 U.S. 662 (2009)",
+        "flavor": "A private lender sues a borrower company for common-law fraud. The complaint identifies three misrepresentations about the company's receivables that its CFO made on particular dates in specific calls with the lender, explains why each was false (the company's own ledgers showed those receivables had already been written off), and alleges the lender extended a $2.3 million loan in reliance and lost it.",
+        "explanation": "Fraud must be pleaded with particularity under Rule 9(b): who said what, when, where, and why it was false, though intent may be alleged generally. A complaint that supplies those specifics and states a plausible claim survives a motion to dismiss even if the defendant disputes the facts.",
+        "citation": "Fed. R. Civ. P. 9(b); Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007); Ashcroft v. Iqbal, 556 U.S. 662 (2009)",
         "correctRuling": "deny",
         "ruling": {
           "grant": "complaint dismissed",
           "deny": "case proceeds"
         },
         "consequence": {
-          "grant": "A factually specific complaint is dismissed — exactly what Twombly and Iqbal do not require.",
-          "deny": "Motion denied. The complaint pleads sufficient facts to state a plausible fraud claim."
+          "grant": "A fraud complaint that pleads who, what, when, where, and why is dismissed — more than Rule 9(b) requires.",
+          "deny": "Motion denied. The complaint pleads fraud with the particularity Rule 9(b) demands."
         },
         "repEffect": {
           "grant": -12,
@@ -2466,7 +2771,8 @@ const TRACKS = {
         },
         "id": "civPro-002",
         "legacyTitles": [
-          "Motion to Dismiss — Plausible Claim Stated"
+          "Motion to Dismiss — Plausible Claim Stated",
+          "Motion to Dismiss — Fraud in Lender Calls"
         ],
         "topic": "pleading",
         "jurisdiction": "U.S. federal",
@@ -2475,6 +2781,10 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Civil Procedure Rule 9",
+            "url": "https://www.law.cornell.edu/rules/frcp/rule_9"
+          },
+          {
             "label": "Opinion · 550 U.S. 544",
             "url": "https://supreme.justia.com/cases/federal/us/550/544/"
           },
@@ -2482,7 +2792,8 @@ const TRACKS = {
             "label": "Opinion · 556 U.S. 662",
             "url": "https://supreme.justia.com/cases/federal/us/556/662/"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion for Summary Judgment — Genuine Dispute",
@@ -2525,12 +2836,12 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Compel Discovery",
+        "title": "Motion for Protective Order — Boilerplate Objections",
         "difficulty": "easy",
         "party": "defendant",
         "flavor": "Plaintiff made targeted document requests for financial records central to the contract dispute. Defendant responded with boilerplate objections, produced nothing, identified no privilege, and offered no affidavit explaining any burden. Defendant now moves for a protective order shielding the records from discovery.",
-        "explanation": "A party must respond substantively to discovery requests. Boilerplate objections without supporting specifics or a privilege log do not justify wholesale non-production or a protective order.",
-        "citation": "Fed. R. Civ. P. 26(c), 37(a)",
+        "explanation": "Rule 34 objections must be stated with specificity and say whether documents are being withheld, and privilege claims require a log. A protective order needs a particularized showing of good cause; boilerplate objections do not supply it, and on denial the court may order the discovery produced.",
+        "citation": "Fed. R. Civ. P. 26(b)(5)(A), 26(c)(1)–(2), 34(b)(2)(B)–(C)",
         "correctRuling": "deny",
         "ruling": {
           "grant": "protection granted",
@@ -2546,7 +2857,8 @@ const TRACKS = {
         },
         "id": "civPro-004",
         "legacyTitles": [
-          "Motion to Compel Discovery"
+          "Motion to Compel Discovery",
+          "Motion for Protective Order — Boilerplate Objections"
         ],
         "topic": "discovery",
         "jurisdiction": "U.S. federal",
@@ -2557,24 +2869,29 @@ const TRACKS = {
           {
             "label": "Civil Procedure Rule 26",
             "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+          },
+          {
+            "label": "Civil Procedure Rule 34",
+            "url": "https://www.law.cornell.edu/rules/frcp/rule_34"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion for Default Judgment — Non-Appearance",
         "difficulty": "easy",
         "party": "plaintiff",
-        "flavor": "Defendant was personally served, received confirmation of service, and acknowledged receipt in an email to plaintiff's counsel. No answer, appearance, or motion was filed within 30 days. No contact from defendant or counsel has been made.",
-        "explanation": "Default judgment is appropriate when a properly served defendant fails to plead or otherwise defend, and there is no indication of excusable neglect or a meritorious defense.",
-        "citation": "Fed. R. Civ. P. 55(a)–(b)",
+        "flavor": "Defendant was personally served with the summons and complaint. The 21-day deadline to answer passed with no answer, appearance, or motion, and defendant has had no contact with plaintiff or the court. The clerk entered default under Rule 55(a). Plaintiff now moves for default judgment on a promissory note for a sum certain of $84,000, supported by an affidavit of the amount due.",
+        "explanation": "Once the clerk enters default against a properly served defendant who has failed to plead or otherwise defend, the plaintiff may obtain default judgment under Rule 55(b). A claim for a sum certain proven by affidavit can be decided without a damages hearing.",
+        "citation": "Fed. R. Civ. P. 12(a)(1)(A)(i), 55(a)–(b)",
         "correctRuling": "grant",
         "ruling": {
-          "grant": "default entered",
+          "grant": "default judgment entered",
           "deny": "case continues"
         },
         "consequence": {
-          "grant": "Default judgment entered. Defendant was properly served and chose not to appear.",
-          "deny": "Plaintiff is denied default despite proper service and complete non-appearance."
+          "grant": "Default judgment entered for the sum certain. Defendant was properly served and never appeared.",
+          "deny": "Plaintiff is denied judgment despite proper service, an entered default, and a proven sum certain."
         },
         "repEffect": {
           "grant": 10,
@@ -2591,21 +2908,26 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Civil Procedure Rule 12",
+            "url": "https://www.law.cornell.edu/rules/frcp/rule_12"
+          },
+          {
             "label": "Civil Procedure Rule 55",
             "url": "https://www.law.cornell.edu/rules/frcp/rule_55"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion for Default Judgment — Prompt Correction",
+        "title": "Motion for Default Judgment — Late Answer",
         "difficulty": "easy",
         "party": "plaintiff",
-        "flavor": "Defendant's answer was filed three days late after a documented mail mix-up between its headquarters and outside counsel. Within a week of the deadline, defendant appeared, moved to set aside the default, and presented a potentially strong statute-of-limitations defense.",
-        "explanation": "Courts may set aside a default when the movant shows good cause: a minimal delay, prompt corrective action, and a potentially meritorious defense all counsel against the harsh outcome of default judgment.",
-        "citation": "Fed. R. Civ. P. 55(c), 60(b)",
+        "flavor": "The clerk entered default when defendant's answer deadline passed. Three days later, after a documented mail mix-up between its headquarters and outside counsel, defendant filed its answer, moved to set aside the default, and presented a potentially strong statute-of-limitations defense. Plaintiff moves for default judgment.",
+        "explanation": "Before judgment, a court may set aside an entry of default for good cause under Rule 55(c), a more lenient standard than Rule 60(b) relief from a default judgment. A minimal delay, prompt corrective action, and a potentially meritorious defense all show good cause.",
+        "citation": "Fed. R. Civ. P. 55(c)",
         "correctRuling": "deny",
         "ruling": {
-          "grant": "default entered",
+          "grant": "default judgment entered",
           "deny": "default set aside"
         },
         "consequence": {
@@ -2618,7 +2940,8 @@ const TRACKS = {
         },
         "id": "civPro-006",
         "legacyTitles": [
-          "Motion for Default Judgment — Prompt Correction"
+          "Motion for Default Judgment — Prompt Correction",
+          "Motion for Default Judgment — Late Answer"
         ],
         "topic": "erieAndTrial",
         "jurisdiction": "U.S. federal",
@@ -2630,7 +2953,8 @@ const TRACKS = {
             "label": "Civil Procedure Rule 55",
             "url": "https://www.law.cornell.edu/rules/frcp/rule_55"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Retain Diversity Jurisdiction",
@@ -2638,7 +2962,7 @@ const TRACKS = {
         "party": "plaintiff",
         "flavor": "Plaintiff, a New York citizen, sues two defendants in federal court: a California corporation and a second individual also domiciled in New York. The complaint invokes only diversity jurisdiction. The amount-in-controversy requirement is met. Plaintiff asks the court to keep the case in federal court.",
         "explanation": "Diversity jurisdiction under § 1332 requires complete diversity — no plaintiff may share a state of citizenship with any defendant. A single shared citizenship destroys the federal forum absent another basis.",
-        "citation": "28 U.S.C. § 1332; Exxon Mobil Corp. v. Allapattah Services, Inc., 545 U.S. 546 (2005)",
+        "citation": "28 U.S.C. § 1332; Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806); Exxon Mobil Corp. v. Allapattah Services, Inc., 545 U.S. 546 (2005)",
         "correctRuling": "deny",
         "ruling": {
           "grant": "jurisdiction retained",
@@ -2663,6 +2987,10 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 7 U.S. 267",
+            "url": "https://www.law.cornell.edu/supremecourt/text/7/267"
+          },
+          {
             "label": "Opinion · 545 U.S. 546",
             "url": "https://supreme.justia.com/cases/federal/us/545/546/"
           },
@@ -2670,7 +2998,8 @@ const TRACKS = {
             "label": "28 U.S.C. § 1332",
             "url": "https://www.law.cornell.edu/uscode/text/28/1332"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Dismiss — No Specific Jurisdiction",
@@ -2792,9 +3121,9 @@ const TRACKS = {
         "title": "Motion to Invalidate Arbitration Clause",
         "difficulty": "medium",
         "party": "plaintiff",
-        "flavor": "Plaintiff purchased software through an online checkout. The page displayed: 'By clicking Place Order you agree to our Terms of Service,' with a hyperlink to the terms containing an arbitration clause. Plaintiff clicked 'Place Order' and now asks the court to declare the clause unenforceable so the case can stay in federal court.",
-        "explanation": "The Federal Arbitration Act requires courts to enforce arbitration agreements according to their terms. An online assent mechanism with conspicuous notice and a clear acceptance click creates an enforceable agreement — it cannot be voided merely because the plaintiff would prefer a judicial forum.",
-        "citation": "9 U.S.C. § 2 (Federal Arbitration Act)",
+        "flavor": "Plaintiff purchased software through an online checkout. Directly above the 'Place Order' button, in bold black text, the page stated: 'By clicking Place Order you agree to our Terms of Service,' with 'Terms of Service' shown as a blue, underlined hyperlink to terms containing an arbitration clause. Plaintiff clicked 'Place Order' and now asks the court to declare the clause unenforceable so the case can stay in federal court.",
+        "explanation": "State contract law decides whether an online agreement was formed, and courts enforce sign-in-wrap terms when the notice is reasonably conspicuous and the user's click unambiguously manifests assent. Once a valid agreement exists, the FAA requires enforcing the arbitration clause according to its terms.",
+        "citation": "9 U.S.C. § 2; First Options of Chicago, Inc. v. Kaplan, 514 U.S. 938 (1995); Meyer v. Uber Techs., Inc., 868 F.3d 66 (2d Cir. 2017)",
         "correctRuling": "deny",
         "ruling": {
           "grant": "clause voided",
@@ -2821,15 +3150,20 @@ const TRACKS = {
           {
             "label": "9 U.S.C. § 2",
             "url": "https://www.law.cornell.edu/uscode/text/9/2"
+          },
+          {
+            "label": "Opinion · 514 U.S. 938",
+            "url": "https://www.law.cornell.edu/supremecourt/text/514/938"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Retain Venue in SDNY",
         "difficulty": "medium",
         "party": "plaintiff",
-        "flavor": "Plaintiff filed suit in the Southern District of New York. The contract contains a Delaware forum-selection clause. All relevant witnesses are in Delaware, the relevant documents are stored in Delaware, and plaintiff's counsel practices in New York. Plaintiff asks the court to keep the case in SDNY.",
-        "explanation": "A valid forum-selection clause is a significant factor in the transfer analysis. When private-interest factors — witnesses, documents, and the contractual choice — all point to the transferee forum, the plaintiff's chosen forum must yield.",
+        "flavor": "Plaintiff filed suit in the Southern District of New York. The contract contains a valid clause requiring suit in the U.S. District Court for the District of Delaware. The relevant witnesses and documents are in Delaware, plaintiff's counsel practices in New York, and no unusual public-interest considerations are present. Defendant moves to transfer under § 1404(a); plaintiff asks the court to keep the case in SDNY.",
+        "explanation": "Under Atlantic Marine, a valid forum-selection clause naming a federal forum is enforced through § 1404(a) and given controlling weight in all but the most exceptional cases. The plaintiff's choice of forum gets no weight, private-interest factors are deemed to favor the chosen forum, and only public-interest factors can defeat transfer.",
         "citation": "28 U.S.C. § 1404(a); Atl. Marine Constr. Co. v. U.S. Dist. Ct., 571 U.S. 49 (2013)",
         "correctRuling": "deny",
         "ruling": {
@@ -2837,8 +3171,8 @@ const TRACKS = {
           "deny": "venue transferred"
         },
         "consequence": {
-          "grant": "Venue retained in SDNY despite a forum-selection clause and private-interest factors pointing to Delaware.",
-          "deny": "Case transferred to Delaware. The forum-selection clause and practical factors control over plaintiff's preference."
+          "grant": "Venue retained in SDNY despite a valid Delaware forum-selection clause and no exceptional public-interest factors.",
+          "deny": "Case transferred to Delaware. The parties' forum-selection clause controls."
         },
         "repEffect": {
           "grant": -10,
@@ -2862,7 +3196,8 @@ const TRACKS = {
             "label": "28 U.S.C. § 1404",
             "url": "https://www.law.cornell.edu/uscode/text/28/1404"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion for Sanctions — Evidence Spoliation",
@@ -2944,9 +3279,9 @@ const TRACKS = {
         "title": "Motion to Remand — Improper Removal",
         "difficulty": "medium",
         "party": "plaintiff",
-        "flavor": "Plaintiff, a Texas citizen, sued in Texas state court. Two defendants removed to federal court on diversity grounds. But one defendant is itself a Texas citizen. Plaintiff moves to remand within 30 days of removal.",
-        "explanation": "A diversity case is not removable if any defendant is a citizen of the state in which the action is brought — the 'forum defendant rule.' Additionally, complete diversity must exist at removal. Either defect warrants remand.",
-        "citation": "28 U.S.C. §§ 1441(b)(2), 1447(c)",
+        "flavor": "Plaintiff, an Oklahoma citizen, sued two defendants in Texas state court: a Delaware corporation and a Texas citizen, both properly joined and served. The amount in controversy exceeds $75,000. The defendants removed to federal court on diversity grounds. Plaintiff moves to remand within 30 days of removal.",
+        "explanation": "Complete diversity exists, but under the forum-defendant rule a diversity case may not be removed if any properly joined and served defendant is a citizen of the state where the action was brought. Most courts treat this as a procedural defect that must be raised within 30 days of removal, and plaintiff did so.",
+        "citation": "28 U.S.C. §§ 1332(a), 1441(b)(2), 1447(c)",
         "correctRuling": "grant",
         "ruling": {
           "grant": "remanded to state",
@@ -2973,8 +3308,13 @@ const TRACKS = {
           {
             "label": "28 U.S.C. § 1441",
             "url": "https://www.law.cornell.edu/uscode/text/28/1441"
+          },
+          {
+            "label": "28 U.S.C. § 1447",
+            "url": "https://www.law.cornell.edu/uscode/text/28/1447"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion Under Erie — State or Federal Rule",
@@ -3020,9 +3360,9 @@ const TRACKS = {
         "title": "Motion for Rule 11 Sanctions",
         "difficulty": "medium",
         "party": "defendant",
-        "flavor": "Plaintiff's complaint alleges fraud with allegations directly contradicted by documents plaintiff's counsel had reviewed before filing. Defendant served a Rule 11 letter 25 days ago, giving the 21-day safe-harbor period. Plaintiff did not withdraw the contested allegations.",
-        "explanation": "Rule 11 requires counsel to certify that pleadings have evidentiary support after reasonable inquiry. Filing allegations contradicted by known documents — and refusing to withdraw them after safe-harbor notice — may warrant sanctions.",
-        "citation": "Fed. R. Civ. P. 11",
+        "flavor": "Plaintiff's complaint alleges fraud with allegations directly contradicted by documents plaintiff's counsel had reviewed before filing. Twenty-five days ago, defendant served plaintiff's counsel with its Rule 11 motion without filing it, starting the 21-day safe harbor. Plaintiff did not withdraw the contested allegations, and defendant has now filed the motion.",
+        "explanation": "Rule 11 requires counsel to certify that factual contentions have evidentiary support after reasonable inquiry. Defendant served the motion itself, not just a warning letter, and allowed the 21-day safe harbor to run; allegations contradicted by documents counsel had reviewed may warrant sanctions.",
+        "citation": "Fed. R. Civ. P. 11(b)(3), (c)(2)",
         "correctRuling": "grant",
         "ruling": {
           "grant": "sanctions imposed",
@@ -3040,7 +3380,7 @@ const TRACKS = {
         "legacyTitles": [
           "Motion for Rule 11 Sanctions"
         ],
-        "topic": "discovery",
+        "topic": "pleading",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
         "ambiguous": false,
@@ -3050,16 +3390,17 @@ const TRACKS = {
             "label": "Civil Procedure Rule 11",
             "url": "https://www.law.cornell.edu/rules/frcp/rule_11"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Amend — Relation Back of Amendment",
         "difficulty": "medium",
         "ambiguous": true,
         "party": "plaintiff",
-        "flavor": "Plaintiff timely sued 'John Doe Officer' for excessive force because she did not know which officer was involved. The statute of limitations has now run. Plaintiff moves to amend to name Officer Reyes, who had informal notice of the suit within the Rule 4(m) period, arguing the amendment should relate back under Rule 15(c).",
-        "explanation": "Rule 15(c)(1)(C) requires a 'mistake concerning the proper party's identity.' Several circuits hold that using a John Doe placeholder because the plaintiff does not know the officer's name reflects lack of knowledge rather than a mistake, and refuse relation back; other courts read Krupski more generously. The issue is genuinely contested.",
-        "citation": "Fed. R. Civ. P. 15(c); Krupski v. Costa Crociere S. p. A., 560 U.S. 538 (2010)",
+        "flavor": "Plaintiff timely sued 'John Doe Officer' for excessive force because she did not know which officer was involved. The statute of limitations has now run. Plaintiff moves to amend to name Officer Reyes, who learned of the suit within the Rule 4(m) period and knew he was the officer who made the arrest, arguing the amendment should relate back under Rule 15(c).",
+        "explanation": "Rule 15(c)(1)(C) requires that the new defendant had timely notice and knew or should have known the action would have been brought against him but for a 'mistake concerning the proper party's identity.' Most circuits, including the Second and Seventh, hold that a John Doe placeholder reflects lack of knowledge rather than a mistake and refuse relation back; the Third Circuit allows it, and some courts read Krupski's focus on the defendant's knowledge more generously. The issue is genuinely contested.",
+        "citation": "Fed. R. Civ. P. 15(c)(1)(C); Krupski v. Costa Crociere S. p. A., 560 U.S. 538 (2010); Hogan v. Fischer, 738 F.3d 509 (2d Cir. 2013); Herrera v. Cleveland, 8 F.4th 493 (7th Cir. 2021)",
         "correctRuling": "either",
         "ruling": {
           "grant": "amendment relates back",
@@ -3080,7 +3421,7 @@ const TRACKS = {
         "topic": "erieAndTrial",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
-        "ambiguityReason": "Rule 15(c)(1)(C) requires a 'mistake concerning the proper party's identity.' Several circuits hold that using a John Doe placeholder because the plaintiff does not know the officer's name reflects lack of knowledge rather than a mistake, and refuse relation back; other courts read Krupski more generously. The issue is genuinely contested.",
+        "ambiguityReason": "Rule 15(c)(1)(C) requires that the new defendant had timely notice and knew or should have known the action would have been brought against him but for a 'mistake concerning the proper party's identity.' Most circuits, including the Second and Seventh, hold that a John Doe placeholder reflects lack of knowledge rather than a mistake and refuse relation back; the Third Circuit allows it, and some courts read Krupski's focus on the defendant's knowledge more generously. The issue is genuinely contested.",
         "authorities": [
           {
             "label": "Opinion · 560 U.S. 538",
@@ -3090,23 +3431,24 @@ const TRACKS = {
             "label": "Civil Procedure Rule 15",
             "url": "https://www.law.cornell.edu/rules/frcp/rule_15"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Dismiss — Lack of Standing",
         "difficulty": "hard",
         "party": "defendant",
-        "flavor": "Plaintiff's personal data was stolen in a breach of defendant's database. No identity theft, fraud, or financial loss has occurred. Plaintiff's only claimed injury is 'fear that the data may be misused in the future' and the time spent monitoring credit reports.",
-        "explanation": "Article III standing requires a concrete, particularized, and actual or imminent injury. On this sparse record, feared future misuse of stolen data without actual misuse, fraud, financial loss, or a clearly imminent threat is generally insufficient, though data-breach standing remains fact- and circuit-sensitive.",
-        "citation": "Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992); TransUnion LLC v. Ramirez, 594 U.S. 413 (2021)",
+        "flavor": "Hackers accessed defendant's marketing database and copied customers' names and email addresses. No Social Security numbers, financial account numbers, or passwords were exposed, and there is no evidence the data has been posted or misused. Plaintiff sues for money damages only, alleging fear of future misuse and time spent monitoring credit reports.",
+        "explanation": "Article III standing requires a concrete injury. Under TransUnion, a risk of future harm alone cannot support a damages claim, and under Clapper a plaintiff cannot manufacture standing by spending time or money guarding against speculative harm. Exposure of low-sensitivity data with no misuse falls short; breaches of sensitive data remain contested across circuits.",
+        "citation": "TransUnion LLC v. Ramirez, 594 U.S. 413 (2021); Clapper v. Amnesty Int'l USA, 568 U.S. 398 (2013); Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992)",
         "correctRuling": "grant",
         "ruling": {
           "grant": "dismissed for no standing",
           "deny": "case proceeds"
         },
         "consequence": {
-          "grant": "Case dismissed. On this record, speculative future misuse does not satisfy injury in fact.",
-          "deny": "Case proceeds in federal court on the basis of feared future harm that has not materialized."
+          "grant": "Case dismissed. Exposure of names and emails with no misuse is not a concrete injury for a damages claim.",
+          "deny": "Case proceeds on feared future misuse of low-sensitivity data that has not been misused."
         },
         "repEffect": {
           "grant": 12,
@@ -3129,8 +3471,13 @@ const TRACKS = {
           {
             "label": "Opinion · 594 U.S. 413",
             "url": "https://www.law.cornell.edu/supremecourt/text/20-297"
+          },
+          {
+            "label": "Opinion · 568 U.S. 398",
+            "url": "https://www.law.cornell.edu/supremecourt/text/11-1025"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Certify Class — Uniform Policy",
@@ -3373,9 +3720,9 @@ const TRACKS = {
         "difficulty": "medium",
         "ambiguous": true,
         "party": "defendant",
-        "flavor": "Defendant seeks to seal specific financial exhibits containing pricing algorithms it argues are trade secrets. The press has intervened. The proposed sealing covers only the four disputed exhibits, not the full docket, and defendant provides supporting declarations from its CFO.",
-        "explanation": "There is a strong presumption of public access to court records, but trade secret exhibits can sometimes be sealed on a particularized showing. Whether this showing is sufficient is genuinely contested — courts diverge on how closely to scrutinize such requests.",
-        "citation": "Fed. R. Civ. P. 26(c); common law right of public access",
+        "flavor": "Defendant seeks to seal four exhibits attached to its motion for summary judgment, which contain pricing algorithms it argues are trade secrets. The press has intervened. The proposed sealing covers only those four exhibits, not the full docket, and defendant provides declarations from its CFO explaining the competitive harm disclosure would cause.",
+        "explanation": "Exhibits filed in support of a dispositive motion are judicial records with a strong presumption of public access, which takes compelling reasons — not just Rule 26(c) good cause — to overcome. Trade secrets can qualify, but courts diverge on how closely to scrutinize narrowly tailored sealing requests, so the outcome is genuinely contested.",
+        "citation": "Nixon v. Warner Commc'ns, Inc., 435 U.S. 589 (1978); Kamakana v. City & Cnty. of Honolulu, 447 F.3d 1172 (9th Cir. 2006)",
         "correctRuling": "either",
         "ruling": {
           "grant": "exhibits sealed",
@@ -3396,13 +3743,14 @@ const TRACKS = {
         "topic": "discovery",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
-        "ambiguityReason": "There is a strong presumption of public access to court records, but trade secret exhibits can sometimes be sealed on a particularized showing. Whether this showing is sufficient is genuinely contested — courts diverge on how closely to scrutinize such requests.",
+        "ambiguityReason": "Exhibits filed in support of a dispositive motion are judicial records with a strong presumption of public access, which takes compelling reasons — not just Rule 26(c) good cause — to overcome. Trade secrets can qualify, but courts diverge on how closely to scrutinize narrowly tailored sealing requests, so the outcome is genuinely contested.",
         "authorities": [
           {
-            "label": "Civil Procedure Rule 26",
-            "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+            "label": "Opinion · 435 U.S. 589",
+            "url": "https://www.law.cornell.edu/supremecourt/text/435/589"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Stay Litigation Pending Criminal Investigation",
@@ -3410,8 +3758,8 @@ const TRACKS = {
         "ambiguous": true,
         "party": "defendant",
         "flavor": "Defendant is under active DOJ investigation for the same conduct at issue in this civil case. Defendant seeks a stay of civil proceedings, arguing Fifth Amendment concerns. Plaintiff shows no evidence will be lost and argues mounting delay prejudice.",
-        "explanation": "Courts have inherent power to stay civil proceedings pending a related criminal investigation but must balance the plaintiff's interest against self-incrimination concerns. The overlap of civil and criminal claims creates genuinely competing equities, and outcomes vary widely.",
-        "citation": "Fed. R. Civ. P. 26(c); court's inherent authority",
+        "explanation": "Courts have inherent power to stay civil proceedings pending a related criminal matter but must balance the plaintiff's interest in proceeding against the defendant's self-incrimination concerns. Stays are granted more readily after indictment than during a pre-indictment investigation like this one, and outcomes vary widely.",
+        "citation": "Landis v. North American Co., 299 U.S. 248 (1936); United States v. Kordel, 397 U.S. 1 (1970)",
         "correctRuling": "either",
         "ruling": {
           "grant": "civil stayed",
@@ -3432,34 +3780,39 @@ const TRACKS = {
         "topic": "erieAndTrial",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
-        "ambiguityReason": "Courts have inherent power to stay civil proceedings pending a related criminal investigation but must balance the plaintiff's interest against self-incrimination concerns. The overlap of civil and criminal claims creates genuinely competing equities, and outcomes vary widely.",
+        "ambiguityReason": "Courts have inherent power to stay civil proceedings pending a related criminal matter but must balance the plaintiff's interest in proceeding against the defendant's self-incrimination concerns. Stays are granted more readily after indictment than during a pre-indictment investigation like this one, and outcomes vary widely.",
         "authorities": [
           {
-            "label": "Civil Procedure Rule 26",
-            "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+            "label": "Opinion · 299 U.S. 248",
+            "url": "https://www.law.cornell.edu/supremecourt/text/299/248"
+          },
+          {
+            "label": "Opinion · 397 U.S. 1",
+            "url": "https://www.law.cornell.edu/supremecourt/text/397/1"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Decline Supplemental Jurisdiction",
         "difficulty": "hard",
-        "ambiguous": true,
+        "ambiguous": false,
         "party": "defendant",
-        "flavor": "After early dismissal of the sole federal claim on the pleadings, only complex state-law business-tort claims remain. Defendant moves under § 1367(c) to decline supplemental jurisdiction. The case has been pending seven months; limited discovery has occurred; novel state law issues are present.",
-        "explanation": "Once all federal claims are dismissed early in a case, § 1367(c) gives courts broad discretion to decline supplemental jurisdiction over remaining state claims. But considerations of judicial economy, convenience, and fairness cut both ways, and courts split on similar records.",
-        "citation": "28 U.S.C. § 1367(c); United Mine Workers v. Gibbs, 383 U.S. 715 (1966)",
-        "correctRuling": "either",
+        "flavor": "Plaintiff filed suit in federal court. After early dismissal of the sole federal claim on the pleadings, only complex state-law business-tort claims remain. Defendant moves under § 1367(c) to decline supplemental jurisdiction. The case has been pending seven months, only limited discovery has occurred, and the remaining claims raise novel questions of state law.",
+        "explanation": "When all federal claims are dismissed early, judicial economy, convenience, fairness, and comity usually point toward declining supplemental jurisdiction, especially where novel state-law issues remain. Because the case was filed in federal court, the state claims are dismissed without prejudice rather than remanded, and § 1367(d) tolls the limitations period.",
+        "citation": "28 U.S.C. § 1367(c)(1), (c)(3), (d); Carnegie-Mellon Univ. v. Cohill, 484 U.S. 343 (1988); United Mine Workers v. Gibbs, 383 U.S. 715 (1966)",
+        "correctRuling": "grant",
         "ruling": {
-          "grant": "state claims remanded/dismissed",
+          "grant": "state claims dismissed",
           "deny": "federal court retains"
         },
         "consequence": {
-          "grant": "Supplemental jurisdiction declined. Novel state issues belong in state court after early federal dismissal.",
-          "deny": "Federal court retains supplemental jurisdiction. Seven months of federal work and partial discovery support keeping the case."
+          "grant": "Supplemental jurisdiction declined. The state claims are dismissed without prejudice and can be refiled in state court.",
+          "deny": "The federal court keeps novel state-law claims after the only federal claim fell away early."
         },
         "repEffect": {
-          "grant": 5,
-          "deny": 5
+          "grant": 12,
+          "deny": -14
         },
         "id": "civPro-028",
         "legacyTitles": [
@@ -3468,8 +3821,12 @@ const TRACKS = {
         "topic": "jurisdiction",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
-        "ambiguityReason": "Once all federal claims are dismissed early in a case, § 1367(c) gives courts broad discretion to decline supplemental jurisdiction over remaining state claims. But considerations of judicial economy, convenience, and fairness cut both ways, and courts split on similar records.",
+        "ambiguityReason": null,
         "authorities": [
+          {
+            "label": "Opinion · 484 U.S. 343",
+            "url": "https://www.law.cornell.edu/supremecourt/text/484/343"
+          },
           {
             "label": "Opinion · 383 U.S. 715",
             "url": "https://www.law.cornell.edu/supremecourt/text/383/715"
@@ -3478,7 +3835,168 @@ const TRACKS = {
             "label": "28 U.S.C. § 1367",
             "url": "https://www.law.cornell.edu/uscode/text/28/1367"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
+      },
+      {
+        "title": "Motion to Dismiss — Anticipated Federal Defense",
+        "difficulty": "easy",
+        "party": "defendant",
+        "flavor": "Plaintiff, an Ohio citizen, sues an Ohio railroad in federal district court for breach of a state-law lifetime pass contract. The complaint alleges that the railroad has refused to honor the pass solely because it believes a recent federal statute prohibits free rail passes, and asks the court to reject that federal defense. Defendant moves to dismiss under Rule 12(b)(1) for lack of subject-matter jurisdiction.",
+        "explanation": "Under the well-pleaded complaint rule, federal-question jurisdiction exists only when a federal question appears on the face of the plaintiff's properly pleaded claim. An anticipated federal defense — even one pleaded in the complaint — cannot confer jurisdiction, and the parties are not diverse.",
+        "citation": "28 U.S.C. § 1331; Louisville & Nashville R.R. Co. v. Mottley, 211 U.S. 149 (1908)",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "dismissed for lack of jurisdiction",
+          "deny": "federal jurisdiction retained"
+        },
+        "consequence": {
+          "grant": "The suit is dismissed without prejudice so plaintiff may refile in state court.",
+          "deny": "The federal court retains a state-law contract case lacking subject-matter jurisdiction, inviting reversal on appeal."
+        },
+        "repEffect": {
+          "grant": 10,
+          "deny": -12
+        },
+        "id": "civPro-029",
+        "legacyTitles": [
+          "Motion to Dismiss — Anticipated Federal Defense"
+        ],
+        "topic": "jurisdiction",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "28 U.S.C. § 1331",
+            "url": "https://www.law.cornell.edu/uscode/text/28/1331"
+          },
+          {
+            "label": "Opinion · 211 U.S. 149",
+            "url": "https://www.law.cornell.edu/supremecourt/text/211/149"
+          }
+        ],
+        "contentUpdated": "2026-12-03"
+      },
+      {
+        "title": "Motion to Dismiss — Lack of Personal Jurisdiction",
+        "difficulty": "medium",
+        "party": "defendant",
+        "flavor": "After being served, defendant moved to dismiss the complaint solely under Rule 12(b)(6) for failure to state a claim. Two months later, after the court denied that motion, defendant filed a second pre-answer motion under Rule 12(b)(2) arguing that it lacks minimum contacts with the forum state. All facts supporting the jurisdictional objection were known to defendant when it filed its first motion.",
+        "explanation": "A party that makes a Rule 12 motion waives any available defense listed in Rules 12(b)(2)–(5), including lack of personal jurisdiction, if it omits that defense from its initial motion. Raising personal jurisdiction in a successive motion comes too late.",
+        "citation": "Fed. R. Civ. P. 12(g)(2), (h)(1)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "dismissed for no jurisdiction",
+          "deny": "defense waived; case proceeds"
+        },
+        "consequence": {
+          "grant": "The action is erroneously dismissed on a personal-jurisdiction defense defendant already waived.",
+          "deny": "The court enforces Rule 12(h)(1) waiver and directs defendant to answer."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 11
+        },
+        "id": "civPro-030",
+        "legacyTitles": [
+          "Motion to Dismiss — Lack of Personal Jurisdiction"
+        ],
+        "topic": "pleading",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Civil Procedure Rule 12",
+            "url": "https://www.law.cornell.edu/rules/frcp/rule_12"
+          }
+        ],
+        "contentUpdated": "2026-12-03"
+      },
+      {
+        "title": "Motion to Compel — Counsel's Witness Interview Memoranda",
+        "difficulty": "medium",
+        "party": "plaintiff",
+        "flavor": "Following a fatal tugboat sinking, defense counsel interviewed surviving crew members in anticipation of litigation and prepared memoranda summarizing their statements alongside counsel's legal theories and credibility assessments. Plaintiff moves to compel production of those memoranda. All surviving crew members remain available for deposition, and plaintiff has not yet deposed them.",
+        "explanation": "Materials prepared in anticipation of litigation are discoverable only on a showing of substantial need and undue hardship, and an attorney's mental impressions and legal theories receive near-absolute protection. With the witnesses available for deposition and the memoranda containing opinion work product, production must be denied.",
+        "citation": "Fed. R. Civ. P. 26(b)(3); Hickman v. Taylor, 329 U.S. 495 (1947)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "memoranda ordered produced",
+          "deny": "work product protected"
+        },
+        "consequence": {
+          "grant": "Defense counsel is forced to disclose protected opinion work product despite available witnesses.",
+          "deny": "The memoranda remain protected, and plaintiff must obtain witness testimony through depositions."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 12
+        },
+        "id": "civPro-031",
+        "legacyTitles": [
+          "Motion to Compel — Counsel's Witness Interview Memoranda"
+        ],
+        "topic": "discovery",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Civil Procedure Rule 26",
+            "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+          },
+          {
+            "label": "Opinion · 329 U.S. 495",
+            "url": "https://www.law.cornell.edu/supremecourt/text/329/495"
+          }
+        ],
+        "contentUpdated": "2026-12-03"
+      },
+      {
+        "title": "Motion to Dismiss — Second Suit on Same Transaction",
+        "difficulty": "hard",
+        "party": "defendant",
+        "flavor": "Plaintiff previously sued defendant in the Northern District of Ohio, invoking diversity jurisdiction, for breach of contract over a failed 2024 commercial shipment. The court entered final summary judgment for defendant, and plaintiff did not appeal. Plaintiff now files a second federal suit against the same defendant asserting unjust enrichment and negligent misrepresentation arising out of that same shipment. Ohio follows the transactional approach to claim preclusion. Defendant moves to dismiss.",
+        "explanation": "The preclusive effect of a federal diversity judgment is governed by the law of the state where the rendering court sat. Under Ohio's transactional approach, a final judgment on the merits bars later claims between the same parties arising from the same transaction, including new theories that could have been raised in the first suit.",
+        "citation": "Semtek Int'l Inc. v. Lockheed Martin Corp., 531 U.S. 497 (2001); Grava v. Parkman Twp., 73 Ohio St. 3d 379 (1995); Federated Dep't Stores, Inc. v. Moitie, 452 U.S. 394 (1981)",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "second suit barred",
+          "deny": "new theories proceed"
+        },
+        "consequence": {
+          "grant": "The second action is dismissed with prejudice as barred by claim preclusion.",
+          "deny": "Defendant is forced to relitigate the same transaction despite a final, unappealed judgment on the merits."
+        },
+        "repEffect": {
+          "grant": 13,
+          "deny": -15
+        },
+        "id": "civPro-032",
+        "legacyTitles": [
+          "Motion to Dismiss — Second Suit on Same Transaction"
+        ],
+        "topic": "other",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 531 U.S. 497",
+            "url": "https://supreme.justia.com/cases/federal/us/531/497/"
+          },
+          {
+            "label": "Opinion · 452 U.S. 394",
+            "url": "https://www.law.cornell.edu/supremecourt/text/452/394"
+          }
+        ],
+        "contentUpdated": "2026-12-03"
       }
     ]
   },
@@ -3488,20 +4006,20 @@ const TRACKS = {
     "cardClass": "co-card",
     "motions": [
       {
-        "title": "Motion to Deny Prior Restraint — Newspaper Opposes Publication Injunction",
+        "title": "Motion to Dissolve Order Barring Publication",
         "difficulty": "easy",
-        "party": "plaintiff",
-        "flavor": "The federal government seeks a court order barring a major newspaper from publishing an investigative series based on leaked classified documents. Government argues publication will embarrass officials. No specific, concrete harm to national security is identified.",
-        "explanation": "Prior restraints on publication carry a heavy presumption of unconstitutionality. The government must show a direct, immediate, and irreparable harm — embarrassment or classification alone does not suffice.",
+        "party": "defendant",
+        "flavor": "The federal government obtained a temporary restraining order barring a major newspaper from publishing an investigative series based on leaked classified documents. The government argues publication will embarrass officials but identifies no specific, concrete harm to national security. The newspaper moves to dissolve the order.",
+        "explanation": "Any prior restraint on publication bears a heavy presumption against its constitutional validity, and the government carries a heavy burden of showing justification. Embarrassment or the fact of classification alone does not meet that burden.",
         "citation": "Near v. Minnesota, 283 U.S. 697 (1931); New York Times Co. v. United States, 403 U.S. 713 (1971)",
         "correctRuling": "grant",
         "ruling": {
-          "grant": "restraint denied",
-          "deny": "press enjoined"
+          "grant": "order dissolved",
+          "deny": "publication barred"
         },
         "consequence": {
-          "grant": "Prior restraint denied. No showing sufficient to overcome the strong presumption against pre-publication censorship.",
-          "deny": "The press is enjoined from publishing based on embarrassment and classification without an imminent harm showing."
+          "grant": "Restraint dissolved. The government did not overcome the heavy presumption against prior restraints.",
+          "deny": "The press stays enjoined on embarrassment and classification alone, without any showing of concrete harm."
         },
         "repEffect": {
           "grant": 12,
@@ -3509,7 +4027,8 @@ const TRACKS = {
         },
         "id": "conLaw-001",
         "legacyTitles": [
-          "Motion to Deny Prior Restraint — Newspaper Opposes Publication Injunction"
+          "Motion to Deny Prior Restraint — Newspaper Opposes Publication Injunction",
+          "Motion to Dissolve Order Barring Publication"
         ],
         "topic": "firstA",
         "jurisdiction": "U.S. federal",
@@ -3525,23 +4044,24 @@ const TRACKS = {
             "label": "Opinion · 403 U.S. 713",
             "url": "https://www.law.cornell.edu/supremecourt/text/403/713"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion to Dismiss — Incitement Statute Unconstitutionally Overbroad",
+        "title": "Motion to Dismiss — Prosecution for Lecture on Civil Disobedience",
         "difficulty": "easy",
-        "party": "plaintiff",
-        "flavor": "A state law criminalizes 'any advocacy of illegal action, including in academic or historical contexts.' A professor was arrested for lecturing on historical civil-disobedience movements including the civil-rights sit-ins.",
+        "party": "defendant",
+        "flavor": "A state law criminalizes 'any advocacy of illegal action, including in academic or historical contexts.' A professor was arrested for lecturing on historical civil-disobedience movements, including the civil-rights sit-ins, and moves to dismiss the charges as a violation of the First Amendment.",
         "explanation": "The First Amendment protects abstract advocacy of illegal action. Only speech directed to inciting imminent lawless action and likely to produce such action falls outside constitutional protection.",
         "citation": "Brandenburg v. Ohio, 395 U.S. 444 (1969)",
         "correctRuling": "grant",
         "ruling": {
-          "grant": "statute struck",
-          "deny": "statute upheld"
+          "grant": "charges dismissed",
+          "deny": "prosecution proceeds"
         },
         "consequence": {
-          "grant": "Statute invalidated. Abstract advocacy and historical discussion are fully protected under Brandenburg.",
-          "deny": "A law criminalizing all advocacy of illegal action — including academic speech — is upheld."
+          "grant": "Charges dismissed. Abstract advocacy and historical discussion are fully protected under Brandenburg.",
+          "deny": "A professor is prosecuted under a law criminalizing all advocacy of illegal action, including academic speech."
         },
         "repEffect": {
           "grant": 12,
@@ -3549,7 +4069,8 @@ const TRACKS = {
         },
         "id": "conLaw-002",
         "legacyTitles": [
-          "Motion to Dismiss — Incitement Statute Unconstitutionally Overbroad"
+          "Motion to Dismiss — Incitement Statute Unconstitutionally Overbroad",
+          "Motion to Dismiss — Prosecution for Lecture on Civil Disobedience"
         ],
         "topic": "firstA",
         "jurisdiction": "U.S. federal",
@@ -3561,14 +4082,15 @@ const TRACKS = {
             "label": "Opinion · 395 U.S. 444",
             "url": "https://www.law.cornell.edu/supremecourt/text/395/444"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Admit Thermal Scan Evidence",
         "difficulty": "easy",
-        "party": "plaintiff",
-        "flavor": "Without a warrant, federal agents used a thermal-imaging device from the street to detect heat patterns inside defendant's home consistent with a marijuana grow operation. This observation formed the entire basis for a search warrant. The government moves to admit the thermal-scan evidence and fruits of the warrant.",
-        "explanation": "Using sense-enhancing technology to obtain information about the interior of a home that could not otherwise be obtained without physical intrusion is a Fourth Amendment search requiring a warrant.",
+        "party": "government",
+        "flavor": "Without a warrant, federal agents used a thermal-imaging device, a technology not in general public use, from the street to detect heat patterns inside defendant's home consistent with a marijuana grow operation. This observation formed the entire basis for a search warrant. The government moves to admit the thermal-scan evidence and fruits of the warrant.",
+        "explanation": "Using sense-enhancing technology not in general public use to obtain information about the interior of a home that could not otherwise be obtained without physical intrusion is a Fourth Amendment search, presumptively unreasonable without a warrant. The scan and the warrant built on it cannot support admission.",
         "citation": "Kyllo v. United States, 533 U.S. 27 (2001)",
         "correctRuling": "deny",
         "ruling": {
@@ -3597,7 +4119,8 @@ const TRACKS = {
             "label": "Opinion · 533 U.S. 27",
             "url": "https://www.law.cornell.edu/supremecourt/text/533/27"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Enjoin Benefit Termination — Zero Pre-Termination Process",
@@ -3639,14 +4162,14 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
         ]
       },
       {
         "title": "Motion to Dismiss — Defamation Complaint Lacks Actual Malice",
         "difficulty": "easy",
-        "party": "plaintiff",
+        "party": "defendant",
         "flavor": "A U.S. Senator sues a newspaper for publishing a false story about his voting record. The complaint alleges the story was incorrect but does not allege that the newspaper knew it was false or acted with reckless disregard for the truth.",
         "explanation": "Public officials must prove actual malice — knowledge of falsity or reckless disregard for the truth — to recover for defamation about matters of public concern. A plaintiff who does not plead or prove actual malice cannot prevail.",
         "citation": "New York Times Co. v. Sullivan, 376 U.S. 254 (1964)",
@@ -3677,10 +4200,11 @@ const TRACKS = {
             "label": "Opinion · 376 U.S. 254",
             "url": "https://www.law.cornell.edu/supremecourt/text/376/254"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion to Dismiss Prosecution — Fighting Words Not Protected Speech",
+        "title": "Motion to Dismiss Prosecution — Profane Insult to Police Officer",
         "difficulty": "medium",
         "ambiguous": true,
         "party": "defendant",
@@ -3702,7 +4226,8 @@ const TRACKS = {
         },
         "id": "conLaw-006",
         "legacyTitles": [
-          "Motion to Dismiss Prosecution — Fighting Words Not Protected Speech"
+          "Motion to Dismiss Prosecution — Fighting Words Not Protected Speech",
+          "Motion to Dismiss Prosecution — Profane Insult to Police Officer"
         ],
         "topic": "firstA",
         "jurisdiction": "U.S. federal",
@@ -3717,22 +4242,23 @@ const TRACKS = {
             "label": "Opinion · 482 U.S. 451",
             "url": "https://www.law.cornell.edu/supremecourt/text/482/451"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion to Enjoin — Judicial Enforcement of Racially Restrictive Covenant",
+        "title": "Motion to Dismiss — Suit to Enforce Racially Restrictive Covenant",
         "difficulty": "easy",
-        "party": "plaintiff",
-        "flavor": "A homeowners' association sues in state court to block a Black family from taking title to a property based on a 1935 private deed covenant barring sale to non-white buyers. The association argues the covenant is purely a private contract beyond Fourteenth Amendment reach.",
+        "party": "defendant",
+        "flavor": "A homeowners' association sues in state court to block a Black family from taking title to a property based on a 1935 private deed covenant barring sale to non-white buyers. The association argues the covenant is purely a private contract beyond Fourteenth Amendment reach. The family moves to dismiss.",
         "explanation": "Judicial enforcement of a racially restrictive covenant is state action that triggers the Equal Protection Clause. Even a private agreement cannot be enforced by state courts in a manner that denies equal protection.",
         "citation": "Shelley v. Kraemer, 334 U.S. 1 (1948); U.S. Const. amend. XIV",
         "correctRuling": "grant",
         "ruling": {
-          "grant": "covenant unenforceable",
+          "grant": "suit dismissed",
           "deny": "covenant enforced"
         },
         "consequence": {
-          "grant": "Enforcement enjoined. A court order implementing a racial covenant is state action barred by Shelley v. Kraemer.",
+          "grant": "Suit dismissed. A court order enforcing a racial covenant is state action barred by Shelley v. Kraemer.",
           "deny": "State courts are permitted to enforce a racially restrictive covenant — a plain Fourteenth Amendment violation."
         },
         "repEffect": {
@@ -3741,7 +4267,8 @@ const TRACKS = {
         },
         "id": "conLaw-007",
         "legacyTitles": [
-          "Motion to Enjoin — Judicial Enforcement of Racially Restrictive Covenant"
+          "Motion to Enjoin — Judicial Enforcement of Racially Restrictive Covenant",
+          "Motion to Dismiss — Suit to Enforce Racially Restrictive Covenant"
         ],
         "topic": "equalProt",
         "jurisdiction": "U.S. federal",
@@ -3755,17 +4282,18 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion to Dismiss — School Prayer Violates Establishment Clause",
+        "title": "Motion for Preliminary Injunction — State-Composed Classroom Prayer",
         "difficulty": "easy",
         "party": "plaintiff",
-        "flavor": "A state school board directs teachers to lead a brief, nondenominational prayer composed by a state agency at the start of each school day. Students may remain silent, but the prayer is officially sponsored and recited in class.",
+        "flavor": "A state school board directs teachers to lead a brief, nondenominational prayer composed by a state agency at the start of each school day. Students may remain silent, but the prayer is officially sponsored and recited in class. Parents of enrolled students move to enjoin the practice.",
         "explanation": "Government composition and direction of a prayer for recitation in public schools — even a brief, nondenominational one with an opt-out — constitutes an establishment of religion forbidden by the First Amendment. Kennedy v. Bremerton (2022) replaced the Lemon test with a historical-practices analysis, but state-composed classroom prayer remains clearly unconstitutional under any framework.",
-        "citation": "Engel v. Vitale, 370 U.S. 421 (1962); Kennedy v. Bremerton Sch. Dist., 597 U.S. ___ (2022); U.S. Const. amend. I",
+        "citation": "Engel v. Vitale, 370 U.S. 421 (1962); Kennedy v. Bremerton Sch. Dist., 597 U.S. 507 (2022); U.S. Const. amend. I",
         "correctRuling": "grant",
         "ruling": {
           "grant": "prayer enjoined",
@@ -3781,7 +4309,8 @@ const TRACKS = {
         },
         "id": "conLaw-008",
         "legacyTitles": [
-          "Motion to Dismiss — School Prayer Violates Establishment Clause"
+          "Motion to Dismiss — School Prayer Violates Establishment Clause",
+          "Motion for Preliminary Injunction — State-Composed Classroom Prayer"
         ],
         "topic": "firstA",
         "jurisdiction": "U.S. federal",
@@ -3794,10 +4323,15 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/370/421"
           },
           {
+            "label": "Opinion · 597 U.S. 507",
+            "url": "https://www.law.cornell.edu/supremecourt/text/21-418"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion for Just Compensation — Permanent Physical Occupation by Cable Line",
@@ -3835,25 +4369,25 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment V",
-            "url": "https://www.law.cornell.edu/constitution/amendment5"
+            "url": "https://www.law.cornell.edu/constitution/fifth_amendment"
           }
         ]
       },
       {
-        "title": "Motion to Dismiss — Obscenity Prosecution Under Miller Test",
+        "title": "Motion to Set Aside Verdict — Mailed Adult Brochures",
         "difficulty": "easy",
         "party": "defendant",
-        "flavor": "Defendant mass-mailed unsolicited brochures containing hard-core sexual depictions, no literary or scientific context, and offering adult materials for sale. A state obscenity statute tracking the Miller test was applied. The jury found the material, applying contemporary community standards, patently offensive and lacking serious value.",
-        "explanation": "Material is unprotected as obscene if, applying contemporary community standards, the average person would find it appeals to the prurient interest, it depicts sexual conduct in a patently offensive way, and it lacks serious literary, artistic, political, or scientific value.",
-        "citation": "Miller v. California, 413 U.S. 15 (1973); U.S. Const. amend. I",
+        "flavor": "Defendant mass-mailed unsolicited brochures containing hard-core sexual depictions, with no literary or scientific context, offering adult materials for sale. At trial under a state obscenity statute tracking Miller, the properly instructed jury found that, under contemporary community standards, the material appeals to the prurient interest and is patently offensive, and that a reasonable person would find it lacks serious value. Defendant moves to set aside the verdict as a violation of the First Amendment.",
+        "explanation": "Material is unprotected obscenity if, under contemporary community standards, it appeals to the prurient interest and depicts sexual conduct in a patently offensive way, and a reasonable person would find it lacks serious literary, artistic, political, or scientific value. The value prong uses that objective standard, not community standards.",
+        "citation": "Miller v. California, 413 U.S. 15 (1973); Pope v. Illinois, 481 U.S. 497 (1987); U.S. Const. amend. I",
         "correctRuling": "deny",
         "ruling": {
-          "grant": "prosecution barred",
-          "deny": "prosecution proceeds"
+          "grant": "verdict set aside",
+          "deny": "conviction stands"
         },
         "consequence": {
-          "grant": "A prosecution satisfying every element of Miller is barred on a mistaken view of First Amendment scope.",
-          "deny": "Challenge rejected. Material meeting the Miller test is unprotected obscenity."
+          "grant": "A conviction satisfying every element of Miller is set aside on a mistaken view of First Amendment scope.",
+          "deny": "Motion denied. Material meeting the Miller test is unprotected obscenity."
         },
         "repEffect": {
           "grant": -10,
@@ -3861,7 +4395,8 @@ const TRACKS = {
         },
         "id": "conLaw-010",
         "legacyTitles": [
-          "Motion to Dismiss — Obscenity Prosecution Under Miller Test"
+          "Motion to Dismiss — Obscenity Prosecution Under Miller Test",
+          "Motion to Set Aside Verdict — Mailed Adult Brochures"
         ],
         "topic": "firstA",
         "jurisdiction": "U.S. federal",
@@ -3874,10 +4409,15 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/413/15"
           },
           {
+            "label": "Opinion · 481 U.S. 497",
+            "url": "https://www.law.cornell.edu/supremecourt/text/481/497"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Strike Ordinance — Amplified Sound Ban in Public Parks",
@@ -3885,7 +4425,7 @@ const TRACKS = {
         "party": "plaintiff",
         "flavor": "A city ordinance prohibits amplified sound in public parks between 10 p.m. and 7 a.m. It applies equally to all speech and music regardless of content. Plaintiff's band was cited for a midnight concert. Alternative venues — parks with daytime permits and indoor stages — are readily available.",
         "explanation": "Content-neutral time, place, and manner restrictions on speech are upheld if they are narrowly tailored to serve a significant government interest and leave open ample alternative channels of communication.",
-        "citation": "U.S. Const. amend. I",
+        "citation": "Ward v. Rock Against Racism, 491 U.S. 781 (1989); U.S. Const. amend. I",
         "correctRuling": "deny",
         "ruling": {
           "grant": "ordinance struck",
@@ -3910,10 +4450,15 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 491 U.S. 781",
+            "url": "https://www.law.cornell.edu/supremecourt/text/491/781"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Dismiss Conviction — Flag Burning as Protected Symbolic Speech",
@@ -3956,8 +4501,8 @@ const TRACKS = {
         "difficulty": "medium",
         "party": "defendant",
         "flavor": "A state statute restricts certain commercial fishing licenses to members of one racial group, justifying the restriction as preserving 'traditional cultural fishing practices.' No individual determination of cultural affiliation is made. The state moves for summary judgment dismissing the equal-protection challenge.",
-        "explanation": "Racial classifications in government action are subject to strict scrutiny. The government must show a compelling interest pursued by narrowly tailored means. A broad racial category for commercial licenses cannot satisfy that standard.",
-        "citation": "U.S. Const. amend. XIV; strict scrutiny",
+        "explanation": "Racial classifications by government are subject to strict scrutiny: the state must show a compelling interest pursued by narrowly tailored means, and a broad racial category for commercial licenses cannot satisfy that standard. Classifications based on membership in a federally recognized tribe are treated as political rather than racial, but this statute classifies by race.",
+        "citation": "City of Richmond v. J.A. Croson Co., 488 U.S. 469 (1989); Students for Fair Admissions, Inc. v. President & Fellows of Harvard Coll., 600 U.S. 181 (2023); U.S. Const. amend. XIV",
         "correctRuling": "deny",
         "ruling": {
           "grant": "statute upheld",
@@ -3982,18 +4527,27 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 488 U.S. 469",
+            "url": "https://www.law.cornell.edu/supremecourt/text/488/469"
+          },
+          {
+            "label": "Opinion · 600 U.S. 181",
+            "url": "https://www.law.cornell.edu/supremecourt/text/20-1199"
+          },
+          {
             "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion for Religious Exemption from Neutral Peyote Prohibition",
         "difficulty": "medium",
         "party": "plaintiff",
-        "flavor": "A state law prohibits the possession of peyote, a controlled substance. Members of a Native American church seek an exemption, arguing the law burdens their sacramental use. The law is neutral and generally applicable — it makes no reference to religion and applies to everyone.",
-        "explanation": "A neutral, generally applicable law that incidentally burdens religious practice does not violate the Free Exercise Clause, even if it creates a substantial burden on sincere religious belief. Fulton v. Philadelphia (2021) narrowed Smith by finding laws that allow individualized exemptions are not 'generally applicable,' but the core Smith rule holds for truly neutral, no-exemption statutes.",
-        "citation": "Employment Division v. Smith, 494 U.S. 872 (1990); Fulton v. City of Philadelphia, 593 U.S. 522 (2021); U.S. Const. amend. I",
+        "flavor": "A state law prohibits possession of peyote, a controlled substance, with no exceptions. Plaintiffs, who use peyote sacramentally but are not members of a federally recognized tribe, seek an exemption under the Free Exercise Clause; the state has no religious-freedom statute. The law makes no reference to religion and applies to everyone.",
+        "explanation": "A neutral, generally applicable law that incidentally burdens religious practice does not violate the Free Exercise Clause, even if the burden on sincere belief is substantial. Fulton narrowed Smith for laws with individualized exemptions, and a 1994 federal statute protects ceremonial peyote use by tribe members, but neither helps these plaintiffs.",
+        "citation": "Employment Division v. Smith, 494 U.S. 872 (1990); Fulton v. City of Philadelphia, 593 U.S. 522 (2021); 42 U.S.C. § 1996a; U.S. Const. amend. I",
         "correctRuling": "deny",
         "ruling": {
           "grant": "exemption granted",
@@ -4027,9 +4581,14 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
+          },
+          {
+            "label": "42 U.S.C. § 1996a",
+            "url": "https://www.law.cornell.edu/uscode/text/42/1996a"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Enforce Political Sign Ordinance",
@@ -4037,7 +4596,7 @@ const TRACKS = {
         "party": "defendant",
         "flavor": "A city ordinance prohibits political signs in residential front yards but expressly permits commercial signs, real-estate 'for sale' signs, and holiday decorations in the same locations. Plaintiff posted a yard sign supporting a local ballot initiative. The city moves to enforce the ordinance and dismiss the First Amendment challenge.",
         "explanation": "A law that distinguishes permissible from impermissible signs based on their content is a content-based restriction subject to strict scrutiny, which is rarely satisfied.",
-        "citation": "U.S. Const. amend. I",
+        "citation": "Reed v. Town of Gilbert, 576 U.S. 155 (2015); U.S. Const. amend. I",
         "correctRuling": "deny",
         "ruling": {
           "grant": "ordinance enforced",
@@ -4062,18 +4621,23 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 576 U.S. 155",
+            "url": "https://www.law.cornell.edu/supremecourt/text/13-502"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Enjoin Extremist March Through Residential Neighborhood",
         "difficulty": "medium",
-        "party": "defendant",
+        "party": "plaintiff",
         "flavor": "An extremist group obtained a city permit for a march through a neighborhood targeted by their rhetoric. Residents seek an injunction. The march will proceed on public streets under narrowly drawn, content-neutral permit conditions. No evidence of planned imminent violence is presented.",
-        "explanation": "The First Amendment protects even deeply offensive speech on public streets, so long as the speech does not constitute incitement to imminent lawless action. Courts may not enjoin a march solely because of its repugnant message.",
-        "citation": "Brandenburg v. Ohio, 395 U.S. 444 (1969); U.S. Const. amend. I",
+        "explanation": "The First Amendment protects even deeply offensive speech on public streets unless it is incitement to imminent lawless action. A court order barring a permitted march because of its repugnant message would be an unconstitutional prior restraint.",
+        "citation": "Brandenburg v. Ohio, 395 U.S. 444 (1969); Nat'l Socialist Party of Am. v. Village of Skokie, 432 U.S. 43 (1977); Snyder v. Phelps, 562 U.S. 443 (2011); U.S. Const. amend. I",
         "correctRuling": "deny",
         "ruling": {
           "grant": "march enjoined",
@@ -4102,18 +4666,27 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/395/444"
           },
           {
+            "label": "Opinion · 432 U.S. 43",
+            "url": "https://www.law.cornell.edu/supremecourt/text/432/43"
+          },
+          {
+            "label": "Opinion · 562 U.S. 443",
+            "url": "https://www.law.cornell.edu/supremecourt/text/09-751"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion to Uphold Gun-Free School Zones Act Indictment",
+        "title": "Motion to Uphold Indictment — 1990 School-Zone Gun Statute",
         "difficulty": "medium",
-        "party": "plaintiff",
-        "flavor": "Defendant, a high-school senior, was charged under a federal statute making it a crime to possess a firearm in a local school zone. The statute contains no jurisdictional element requiring a connection to interstate commerce and no congressional findings tying school-zone gun possession to interstate commerce. The government moves to sustain the indictment.",
-        "explanation": "Congress's Commerce Clause power reaches channels of commerce, instrumentalities of commerce, and activities that substantially affect interstate commerce. A pure regulation of non-economic conduct in a school zone, without a jurisdictional hook, exceeds that authority.",
-        "citation": "United States v. Lopez, 514 U.S. 549 (1995); U.S. Const. art. I, § 8, cl. 3",
+        "party": "government",
+        "flavor": "Defendant, a high-school senior, was charged under a federal statute, as originally enacted in 1990, making it a crime to possess a firearm in a local school zone. As then written, the statute contained no jurisdictional element requiring a connection to interstate commerce and no congressional findings tying school-zone gun possession to interstate commerce. The government moves to sustain the indictment.",
+        "explanation": "Congress's Commerce Clause power reaches channels of commerce, instrumentalities of commerce, and activities that substantially affect interstate commerce. A pure regulation of non-economic conduct in a school zone, without a jurisdictional hook, exceeds that authority. Congress later added an interstate-commerce element, and courts have upheld the amended statute.",
+        "citation": "United States v. Lopez, 514 U.S. 549 (1995); 18 U.S.C. § 922(q); U.S. Const. art. I, § 8, cl. 3",
         "correctRuling": "deny",
         "ruling": {
           "grant": "indictment upheld",
@@ -4129,7 +4702,8 @@ const TRACKS = {
         },
         "id": "conLaw-017",
         "legacyTitles": [
-          "Motion to Uphold Gun-Free School Zones Act Indictment"
+          "Motion to Uphold Gun-Free School Zones Act Indictment",
+          "Motion to Uphold Indictment — 1990 School-Zone Gun Statute"
         ],
         "topic": "commerce",
         "jurisdiction": "U.S. federal",
@@ -4140,8 +4714,17 @@ const TRACKS = {
           {
             "label": "Opinion · 514 U.S. 549",
             "url": "https://www.law.cornell.edu/supremecourt/text/514/549"
+          },
+          {
+            "label": "18 U.S.C. § 922",
+            "url": "https://www.law.cornell.edu/uscode/text/18/922"
+          },
+          {
+            "label": "Constitution · Article I",
+            "url": "https://www.law.cornell.edu/constitution/articlei"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Uphold Out-of-State Waste Import Ban",
@@ -4215,7 +4798,7 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
         ]
       },
@@ -4259,7 +4842,7 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment II",
-            "url": "https://www.law.cornell.edu/constitution/amendment2"
+            "url": "https://www.law.cornell.edu/constitution/second_amendment"
           }
         ]
       },
@@ -4268,8 +4851,8 @@ const TRACKS = {
         "difficulty": "medium",
         "party": "plaintiff",
         "flavor": "Several public-school students wore black armbands to school to protest a foreign war. The protest was silent and caused no disruption beyond isolated conversations. School officials, anticipating discomfort, suspended the students under a newly adopted no-armband rule applied only to this protest.",
-        "explanation": "Students do not shed First Amendment rights at the schoolhouse gate. Schools may regulate student speech only where it materially and substantially disrupts the educational environment — a reasonable forecast of disruption must rest on more than 'undifferentiated fear or apprehension.'",
-        "citation": "Tinker v. Des Moines Indep. Cmty. Sch. Dist., 393 U.S. 503 (1969); U.S. Const. amend. I",
+        "explanation": "Students do not shed First Amendment rights at the schoolhouse gate. Outside narrow exceptions for lewd, school-sponsored, or drug-promoting speech, a school may not punish student political expression without a reasonable forecast of material and substantial disruption — not mere 'undifferentiated fear or apprehension.'",
+        "citation": "Tinker v. Des Moines Indep. Cmty. Sch. Dist., 393 U.S. 503 (1969); Bethel Sch. Dist. No. 403 v. Fraser, 478 U.S. 675 (1986); Hazelwood Sch. Dist. v. Kuhlmeier, 484 U.S. 260 (1988); Morse v. Frederick, 551 U.S. 393 (2007); U.S. Const. amend. I",
         "correctRuling": "grant",
         "ruling": {
           "grant": "discipline reversed",
@@ -4298,17 +4881,30 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/393/503"
           },
           {
+            "label": "Opinion · 478 U.S. 675",
+            "url": "https://www.law.cornell.edu/supremecourt/text/478/675"
+          },
+          {
+            "label": "Opinion · 484 U.S. 260",
+            "url": "https://www.law.cornell.edu/supremecourt/text/484/260"
+          },
+          {
+            "label": "Opinion · 551 U.S. 393",
+            "url": "https://www.law.cornell.edu/supremecourt/text/06-278"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
-        "title": "Motion to Dismiss — No Fundamental Right to Physician-Assisted Suicide",
+        "title": "Motion for Preliminary Injunction — Physician-Assisted Suicide Ban",
         "difficulty": "medium",
         "party": "plaintiff",
-        "flavor": "A state criminalizes aiding or causing a suicide. Plaintiffs — terminally ill patients and physicians willing to prescribe lethal medication — argue the statute violates substantive due process by infringing a fundamental right to determine the time and manner of one's death.",
-        "explanation": "Substantive due process protects only those rights deeply rooted in the Nation's history and tradition and implicit in the concept of ordered liberty. Physician-assisted suicide is not among them; the state need only show a rational basis, which it easily does.",
+        "flavor": "A state criminalizes aiding or causing a suicide. Plaintiffs — terminally ill patients and physicians willing to prescribe lethal medication — argue the statute violates substantive due process by infringing a fundamental right to determine the time and manner of one's death, and move to enjoin its enforcement.",
+        "explanation": "Substantive due process protects only those rights deeply rooted in the Nation's history and tradition and implicit in the concept of ordered liberty. Physician-assisted suicide is not among them, so the ban need only have a rational basis, which it easily has, and plaintiffs cannot show a likelihood of success.",
         "citation": "Washington v. Glucksberg, 521 U.S. 702 (1997); U.S. Const. amend. XIV",
         "correctRuling": "deny",
         "ruling": {
@@ -4325,7 +4921,8 @@ const TRACKS = {
         },
         "id": "conLaw-022",
         "legacyTitles": [
-          "Motion to Dismiss — No Fundamental Right to Physician-Assisted Suicide"
+          "Motion to Dismiss — No Fundamental Right to Physician-Assisted Suicide",
+          "Motion for Preliminary Injunction — Physician-Assisted Suicide Ban"
         ],
         "topic": "dueProcess",
         "jurisdiction": "U.S. federal",
@@ -4339,9 +4936,10 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Strike Compelled Government Disclosure Statement",
@@ -4349,7 +4947,7 @@ const TRACKS = {
         "party": "plaintiff",
         "flavor": "A state law requires all charities soliciting donations to include a government-authored paragraph stating the charity 'may not use funds efficiently.' The statement is contested by the charity and misrepresents its independently audited spending record.",
         "explanation": "The government generally may not force a private speaker to carry the government's own contested message. A compelled disclosure that is disputed, misleading, or not purely factual and noncontroversial is constitutionally suspect.",
-        "citation": "National Institute of Family and Life Advocates v. Becerra, 585 U.S. 755 (2018); see also 303 Creative LLC v. Elenis, 600 U.S. 570 (2023)",
+        "citation": "Riley v. Nat'l Fed'n of the Blind of N.C., Inc., 487 U.S. 781 (1988); National Institute of Family and Life Advocates v. Becerra, 585 U.S. 755 (2018); see also 303 Creative LLC v. Elenis, 600 U.S. 570 (2023)",
         "correctRuling": "grant",
         "ruling": {
           "grant": "mandate struck",
@@ -4374,6 +4972,10 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 487 U.S. 781",
+            "url": "https://www.law.cornell.edu/supremecourt/text/487/781"
+          },
+          {
             "label": "Opinion · 585 U.S. 755",
             "url": "https://www.law.cornell.edu/supremecourt/text/16-1140"
           },
@@ -4381,7 +4983,8 @@ const TRACKS = {
             "label": "Opinion · 600 U.S. 570",
             "url": "https://www.supremecourt.gov/opinions/22pdf/600us1r58_7khn.pdf"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Strike Airport Solicitation Ban — First Amendment",
@@ -4420,7 +5023,7 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Enjoin License Revocation — Constitutionally Inadequate Hearing",
+        "title": "Motion to Enjoin License Revocation — Telephone Hearing",
         "difficulty": "hard",
         "party": "plaintiff",
         "flavor": "The state revokes plaintiff's 20-year professional license — her sole livelihood — based on disputed witness credibility about a single client complaint. Notice comes the same week; the 'hearing' is one informal phone call with no right to cross-examine, no transcript, no written decision, no predeprivation emergency, and no meaningful postdeprivation review available.",
@@ -4441,7 +5044,8 @@ const TRACKS = {
         },
         "id": "conLaw-025",
         "legacyTitles": [
-          "Motion to Enjoin License Revocation — Constitutionally Inadequate Hearing"
+          "Motion to Enjoin License Revocation — Constitutionally Inadequate Hearing",
+          "Motion to Enjoin License Revocation — Telephone Hearing"
         ],
         "topic": "dueProcess",
         "jurisdiction": "U.S. federal",
@@ -4455,9 +5059,10 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Dismiss — Federal Marijuana Prosecution of Home Medical Grower",
@@ -4535,7 +5140,7 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment V",
-            "url": "https://www.law.cornell.edu/constitution/amendment5"
+            "url": "https://www.law.cornell.edu/constitution/fifth_amendment"
           }
         ]
       },
@@ -4575,30 +5180,30 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment X",
-            "url": "https://www.law.cornell.edu/constitution/amendment10"
+            "url": "https://www.law.cornell.edu/constitution/tenth_amendment"
           }
         ]
       },
       {
         "title": "Motion to Recuse — Pre-Bench Sentencing Campaign Statement",
         "difficulty": "hard",
-        "ambiguous": true,
+        "ambiguous": false,
         "party": "defendant",
-        "flavor": "Before taking the bench, a judge gave a campaign speech calling 'lenient sentencing for violent crime a civic failure.' She is now assigned to a sentencing hearing in a violent-crime case. Defendant moves to recuse based on the speech.",
-        "explanation": "General expressions of judicial philosophy rarely mandate recusal. Whether a campaign statement about a category of crime creates a constitutionally intolerable appearance of prejudgment in a specific case of that type is a genuinely contested line.",
-        "citation": "28 U.S.C. § 455(a); U.S. Const. amend. XIV (Due Process)",
-        "correctRuling": "either",
+        "flavor": "Before taking the bench, a judge gave a campaign speech calling 'lenient sentencing for violent crime a civic failure.' The speech did not mention defendant or any pending case. She is now assigned to a sentencing hearing in a violent-crime case. Defendant moves to recuse based on the speech.",
+        "explanation": "Due process requires recusal only when the probability of actual bias is too high to be constitutionally tolerable, as with a judge's personal stake or extreme campaign support from a party. Judicial candidates may announce general views, and a statement of sentencing philosophy that neither targets this defendant nor pledges a result does not meet that bar.",
+        "citation": "Caperton v. A.T. Massey Coal Co., 556 U.S. 868 (2009); Republican Party of Minn. v. White, 536 U.S. 765 (2002); U.S. Const. amend. XIV (Due Process)",
+        "correctRuling": "deny",
         "ruling": {
           "grant": "judge recused",
           "deny": "judge remains"
         },
         "consequence": {
-          "grant": "Recusal granted. The direct connection between the campaign statement and this sentencing hearing creates an appearance problem.",
-          "deny": "Recusal denied. A general campaign statement about sentencing philosophy does not amount to prejudgment of this defendant."
+          "grant": "Recusal granted on a general campaign statement that neither targets this defendant nor pledges an outcome.",
+          "deny": "Recusal denied. A general statement of sentencing philosophy does not amount to prejudgment of this defendant."
         },
         "repEffect": {
-          "grant": 5,
-          "deny": 5
+          "grant": -14,
+          "deny": 12
         },
         "id": "conLaw-029",
         "legacyTitles": [
@@ -4607,17 +5212,22 @@ const TRACKS = {
         "topic": "dueProcess",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
-        "ambiguityReason": "General expressions of judicial philosophy rarely mandate recusal. Whether a campaign statement about a category of crime creates a constitutionally intolerable appearance of prejudgment in a specific case of that type is a genuinely contested line.",
+        "ambiguityReason": null,
         "authorities": [
           {
-            "label": "Constitution · Amendment XIV",
-            "url": "https://www.law.cornell.edu/constitution/amendment14"
+            "label": "Opinion · 556 U.S. 868",
+            "url": "https://www.law.cornell.edu/supremecourt/text/08-22"
           },
           {
-            "label": "28 U.S.C. § 455",
-            "url": "https://www.law.cornell.edu/uscode/text/28/455"
+            "label": "Opinion · 536 U.S. 765",
+            "url": "https://www.law.cornell.edu/supremecourt/text/536/765"
+          },
+          {
+            "label": "Constitution · Amendment XIV",
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Strike Donor Disclosure Requirement — First Amendment",
@@ -4659,26 +5269,26 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
         ]
       },
       {
-        "title": "Motion to Strike Permit Fee for Political Yard Signs",
+        "title": "Motion to Strike Permit Fee for Residential Yard Signs",
         "difficulty": "medium",
         "ambiguous": true,
         "party": "plaintiff",
-        "flavor": "A city requires any business or home displaying a political sign larger than two square feet to pay a $35 annual permit fee. The city argues the fee covers administrative review costs. Plaintiff argues the fee targets political speech and chills expression.",
-        "explanation": "Nominal fees for permits to engage in expressive activity are sometimes upheld when genuinely tied to administrative costs. Whether $35 is a reasonable cost-recovery fee or an impermissible tax on speech is close enough that courts have split.",
-        "citation": "U.S. Const. amend. I",
+        "flavor": "A city requires anyone displaying a temporary sign larger than two square feet on residential property — political, commercial, or otherwise — to pay a $35 annual permit fee. The city says the fee covers the cost of reviewing sign size and placement; plaintiff, who wants to post a political yard sign, disputes the city's cost estimate and argues the fee chills expression.",
+        "explanation": "Content-neutral permit fees for expressive activity can be upheld when they are tied to the actual cost of administering the permit system, but fees beyond that cost operate as a tax on speech, and residential signs are a uniquely important and inexpensive medium. Whether this fee is legitimate cost recovery is genuinely contested.",
+        "citation": "Cox v. New Hampshire, 312 U.S. 569 (1941); Murdock v. Pennsylvania, 319 U.S. 105 (1943); City of Ladue v. Gilleo, 512 U.S. 43 (1994); U.S. Const. amend. I",
         "correctRuling": "either",
         "ruling": {
           "grant": "fee struck",
           "deny": "fee upheld"
         },
         "consequence": {
-          "grant": "Permit fee struck down. Even a small fee specifically targeting political signs is a suspicious content-based levy.",
-          "deny": "Permit fee upheld. A modest administrative cost-recovery fee does not meaningfully burden political speech."
+          "grant": "Permit fee struck down as an excessive charge on residential speech.",
+          "deny": "Permit fee upheld as a content-neutral charge tied to administrative costs."
         },
         "repEffect": {
           "grant": 5,
@@ -4686,18 +5296,32 @@ const TRACKS = {
         },
         "id": "conLaw-031",
         "legacyTitles": [
-          "Motion to Strike Permit Fee for Political Yard Signs"
+          "Motion to Strike Permit Fee for Political Yard Signs",
+          "Motion to Strike Permit Fee for Residential Yard Signs"
         ],
         "topic": "firstA",
         "jurisdiction": "U.S. federal",
         "lastReviewed": null,
-        "ambiguityReason": "Nominal fees for permits to engage in expressive activity are sometimes upheld when genuinely tied to administrative costs. Whether $35 is a reasonable cost-recovery fee or an impermissible tax on speech is close enough that courts have split.",
+        "ambiguityReason": "Content-neutral permit fees for expressive activity can be upheld when they are tied to the actual cost of administering the permit system, but fees beyond that cost operate as a tax on speech, and residential signs are a uniquely important and inexpensive medium. Whether this fee is legitimate cost recovery is genuinely contested.",
         "authorities": [
           {
+            "label": "Opinion · 312 U.S. 569",
+            "url": "https://www.law.cornell.edu/supremecourt/text/312/569"
+          },
+          {
+            "label": "Opinion · 319 U.S. 105",
+            "url": "https://www.law.cornell.edu/supremecourt/text/319/105"
+          },
+          {
+            "label": "Opinion · 512 U.S. 43",
+            "url": "https://www.law.cornell.edu/supremecourt/text/512/43"
+          },
+          {
             "label": "Constitution · Amendment I",
-            "url": "https://www.law.cornell.edu/constitution/amendment1"
+            "url": "https://www.law.cornell.edu/constitution/first_amendment"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-03"
       },
       {
         "title": "Motion to Strike State Statute — Incidental Burden on Interstate Trucking",
@@ -4775,9 +5399,177 @@ const TRACKS = {
           },
           {
             "label": "Constitution · Amendment V",
-            "url": "https://www.law.cornell.edu/constitution/amendment5"
+            "url": "https://www.law.cornell.edu/constitution/fifth_amendment"
           }
         ]
+      },
+      {
+        "title": "Motion to Enjoin — Presidential Seizure of Private Steel Mills",
+        "difficulty": "medium",
+        "party": "plaintiff",
+        "flavor": "Facing a nationwide steelworkers' strike during an overseas armed conflict, the President issues an executive order directing the Secretary of Commerce to seize and operate the nation's major private steel mills to maintain munitions production. No federal statute authorizes the seizure, and Congress previously considered and rejected granting seizure authority when enacting labor-dispute legislation. The steel companies move to enjoin the takeover.",
+        "explanation": "The President's power must stem from an act of Congress or the Constitution itself; the Commander-in-Chief and Take Care Clauses do not authorize seizing private property to settle a domestic labor dispute. When the President acts contrary to the implied will of Congress, executive power is at its lowest ebb.",
+        "citation": "Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952); U.S. Const. art. II",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "seizure enjoined",
+          "deny": "seizure upheld"
+        },
+        "consequence": {
+          "grant": "The executive takeover is enjoined as an unconstitutional exercise of Congress's lawmaking authority.",
+          "deny": "The President keeps unilateral control of private industrial facilities without statutory authorization."
+        },
+        "repEffect": {
+          "grant": 10,
+          "deny": -12
+        },
+        "id": "conLaw-034",
+        "legacyTitles": [
+          "Motion to Enjoin — Presidential Seizure of Private Steel Mills"
+        ],
+        "topic": "other",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 343 U.S. 579",
+            "url": "https://www.law.cornell.edu/supremecourt/text/343/579"
+          },
+          {
+            "label": "Constitution · Article II",
+            "url": "https://www.law.cornell.edu/constitution/articleii"
+          }
+        ],
+        "contentUpdated": "2026-12-03"
+      },
+      {
+        "title": "Motion to Suppress — Warrantless GPS Vehicle Tracking",
+        "difficulty": "hard",
+        "party": "defendant",
+        "flavor": "In 2025, without a warrant, federal agents attached a battery-powered GPS tracking device to the undercarriage of defendant's car while it was parked in a public lot. Agents used the device to monitor the vehicle's movements on public streets for 28 days, linking defendant to a stash house. Defendant moves to suppress the tracking data.",
+        "explanation": "Physically installing a GPS device on a vehicle to monitor its movements is a trespass on an 'effect' for the purpose of obtaining information, and so a Fourth Amendment search that generally requires a warrant. Officers acting long after Jones cannot claim good-faith reliance on earlier precedent.",
+        "citation": "United States v. Jones, 565 U.S. 400 (2012); U.S. Const. amend. IV",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "GPS data suppressed",
+          "deny": "GPS data admitted"
+        },
+        "consequence": {
+          "grant": "The 28 days of warrantless GPS tracking data are excluded from trial.",
+          "deny": "The government may introduce the warrantless GPS location logs at trial."
+        },
+        "repEffect": {
+          "grant": 14,
+          "deny": -16
+        },
+        "id": "conLaw-035",
+        "legacyTitles": [
+          "Motion to Suppress — Warrantless GPS Vehicle Tracking"
+        ],
+        "topic": "fourthA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 565 U.S. 400",
+            "url": "https://www.law.cornell.edu/supremecourt/text/10-1259"
+          },
+          {
+            "label": "Constitution · Amendment IV",
+            "url": "https://www.law.cornell.edu/constitution/fourth_amendment"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Summary Judgment — Police Entrance Exam",
+        "difficulty": "medium",
+        "party": "plaintiff",
+        "flavor": "A city police department requires applicants to pass a written verbal-skills test. Black applicants fail it at four times the rate of white applicants. The test was adopted to measure skills used in recruit training, and there is no evidence the city adopted or kept it to exclude Black applicants. Rejected Black applicants move for summary judgment on an equal-protection claim.",
+        "explanation": "A facially neutral law or practice does not violate equal protection solely because it has a racially disproportionate impact; the challenger must prove a discriminatory purpose. Disparate impact is relevant evidence of purpose but is not enough on its own. (Title VII disparate-impact claims follow a different, statutory standard.)",
+        "citation": "Washington v. Davis, 426 U.S. 229 (1976); Personnel Adm'r of Mass. v. Feeney, 442 U.S. 256 (1979); U.S. Const. amend. XIV",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "test struck down",
+          "deny": "test upheld"
+        },
+        "consequence": {
+          "grant": "A neutral entrance exam is struck down on disparate impact alone, with no proof of discriminatory purpose.",
+          "deny": "Motion denied. Disparate impact without discriminatory purpose does not violate equal protection."
+        },
+        "repEffect": {
+          "grant": -12,
+          "deny": 10
+        },
+        "id": "conLaw-036",
+        "legacyTitles": [
+          "Motion for Summary Judgment — Police Entrance Exam"
+        ],
+        "topic": "equalProt",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 426 U.S. 229",
+            "url": "https://www.law.cornell.edu/supremecourt/text/426/229"
+          },
+          {
+            "label": "Opinion · 442 U.S. 256",
+            "url": "https://www.law.cornell.edu/supremecourt/text/442/256"
+          },
+          {
+            "label": "Constitution · Amendment XIV",
+            "url": "https://www.law.cornell.edu/constitution/fourteenth_amendment"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Enjoin — Federal Highway Funding Condition",
+        "difficulty": "hard",
+        "party": "plaintiff",
+        "flavor": "Congress enacts a statute directing the Secretary of Transportation to withhold 5% of a state's otherwise allocable federal highway funds if the state permits persons under age 21 to purchase alcohol. A state whose law allows 19-year-olds to buy beer sues to enjoin the condition, arguing it exceeds the Spending Clause and unconstitutionally coerces the state.",
+        "explanation": "Congress may attach unambiguous conditions to federal grants that promote the general welfare, relate to the federal interest in the funded program, and violate no independent constitutional bar. Withholding a modest 5% share of highway funds is mild encouragement rather than unconstitutional compulsion.",
+        "citation": "South Dakota v. Dole, 483 U.S. 203 (1987); U.S. Const. art. I, § 8, cl. 1",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "funding condition enjoined",
+          "deny": "funding condition upheld"
+        },
+        "consequence": {
+          "grant": "The federal highway-safety incentive is struck down despite its modest financial impact.",
+          "deny": "The funding condition is upheld; the state may keep its lower drinking age and forgo 5% of its highway grant."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 12
+        },
+        "id": "conLaw-037",
+        "legacyTitles": [
+          "Motion to Enjoin — Federal Highway Funding Condition"
+        ],
+        "topic": "commerce",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 483 U.S. 203",
+            "url": "https://www.law.cornell.edu/supremecourt/text/483/203"
+          },
+          {
+            "label": "Constitution · Article I",
+            "url": "https://www.law.cornell.edu/constitution/articlei"
+          }
+        ],
+        "contentUpdated": "2026-12-03"
       }
     ]
   },
@@ -5263,7 +6055,7 @@ const TRACKS = {
         "difficulty": "medium",
         "party": "parents",
         "flavor": "A public elementary school requires young children to participate in LGBTQ-themed storybook lessons and refuses religious opt-outs, while still allowing opt-outs for other noncore activities and sex-education units.",
-        "explanation": "Mahmoud recognized a likely Free Exercise burden where schools require young children to receive instruction that substantially interferes with parents' religious upbringing and deny opt-outs while allowing comparable exemptions.",
+        "explanation": "Mahmoud held that requiring young children to receive instruction that substantially interferes with their parents' religious upbringing, without notice or an opt-out, burdens free exercise in the way Wisconsin v. Yoder recognized. That burden triggers strict scrutiny even if the policy is neutral and generally applicable, and the board's refusal of opt-outs could not survive it.",
         "citation": "Mahmoud v. Taylor, 606 U.S. 522 (2025)",
         "correctRuling": "grant",
         "ruling": {
@@ -5292,7 +6084,8 @@ const TRACKS = {
             "label": "Read the opinion",
             "url": "https://www.law.cornell.edu/supremecourt/text/24-297"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Enjoin Online Age Verification",
@@ -5512,20 +6305,20 @@ const TRACKS = {
         "contentUpdated": "2026-09-08"
       },
       {
-        "title": "Motion to Dismiss - Presidential Immunity",
+        "title": "Motion to Dismiss — Presidential Immunity for Justice Department Discussions",
         "difficulty": "hard",
         "party": "defendant",
-        "flavor": "A former President is criminally charged based in part on official communications with the Justice Department and other executive officers while in office. The indictment also includes campaign conduct.",
-        "explanation": "Trump v. United States recognizes absolute immunity for core constitutional powers, presumptive immunity for other official acts, and no immunity for unofficial conduct. The motion cannot be resolved by treating all charged conduct alike.",
+        "flavor": "A former President is criminally charged. The indictment relies in part on his discussions with the Attorney General and other Justice Department officials about whether to open investigations. He moves to dismiss the charges to the extent they rest on those Justice Department discussions.",
+        "explanation": "Trump v. United States recognizes absolute immunity for acts within the President's conclusive and preclusive constitutional authority, presumptive immunity for other official acts, and no immunity for unofficial conduct. Directing the Justice Department's investigative functions falls in the first category, so those discussions cannot be the basis of a prosecution; other charged conduct must be analyzed separately.",
         "citation": "Trump v. United States, 603 U.S. 593 (2024)",
         "correctRuling": "grant",
         "ruling": {
-          "grant": "official-act allegations barred",
-          "deny": "all allegations proceed unchanged"
+          "grant": "Justice Department allegations barred",
+          "deny": "Justice Department allegations proceed"
         },
         "consequence": {
-          "grant": "Motion granted in part. Official-act allegations require immunity analysis and may be barred.",
-          "deny": "The prosecution proceeds unchanged without separating official from unofficial conduct."
+          "grant": "Motion granted. The President is absolutely immune for his discussions with Justice Department officials, so they cannot support the charges.",
+          "deny": "The prosecution proceeds on conduct within the President's core constitutional authority over the Justice Department."
         },
         "repEffect": {
           "grant": 12,
@@ -5533,7 +6326,8 @@ const TRACKS = {
         },
         "id": "recentScotus-021",
         "legacyTitles": [
-          "Motion to Dismiss - Presidential Immunity"
+          "Motion to Dismiss - Presidential Immunity",
+          "Motion to Dismiss — Presidential Immunity for Justice Department Discussions"
         ],
         "topic": "fedcourts",
         "jurisdiction": "U.S. federal",
@@ -5545,7 +6339,8 @@ const TRACKS = {
             "label": "Read the opinion",
             "url": "https://www.law.cornell.edu/supremecourt/text/23-939"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Dismiss Obstruction Count - January 6 Statute",
@@ -5660,9 +6455,9 @@ const TRACKS = {
         "title": "Motion to Dismiss Surplus-Equity Takings Claim",
         "difficulty": "hard",
         "party": "county",
-        "flavor": "A county sells a home worth $40,000 to recover a $15,000 tax debt and keeps the $25,000 surplus for itself under state forfeiture law. The former owner sues for the surplus. The county moves to dismiss, arguing its forfeiture statute extinguished any property interest in that equity.",
-        "explanation": "Tyler held that government retention of surplus equity after satisfying a tax debt can be a classic taking. State law cannot erase traditional property interests to avoid the Takings Clause.",
-        "citation": "Tyler v. Hennepin County, 598 U.S. 631 (2023)",
+        "flavor": "A county forecloses on a home for a $15,000 tax debt and sells it at a fairly conducted public auction for $40,000. Under state forfeiture law, the county keeps the $25,000 surplus for itself. The former owner sues for the surplus. The county moves to dismiss, arguing its forfeiture statute extinguished any property interest in that equity.",
+        "explanation": "Tyler held that keeping the surplus after satisfying a tax debt can be a classic taking, and state law cannot erase traditional property interests to avoid the Takings Clause. Under Pung, the owner's compensation after a fair tax sale is measured by the auction price, so the claim is for the $25,000 surplus from the sale.",
+        "citation": "Tyler v. Hennepin County, 598 U.S. 631 (2023); Pung v. Isabella County, 609 U.S. 30 (2026)",
         "correctRuling": "deny",
         "ruling": {
           "grant": "takings claim dismissed",
@@ -5689,9 +6484,13 @@ const TRACKS = {
           {
             "label": "Read the opinion",
             "url": "https://www.supremecourt.gov/opinions/22pdf/598us2r27_aplc.pdf"
+          },
+          {
+            "label": "Opinion · 609 U.S. 30",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us1r54_d18e.pdf"
           }
         ],
-        "contentUpdated": "2026-09-08"
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion for Injunction - Union Access Regulation",
@@ -5730,20 +6529,20 @@ const TRACKS = {
         ]
       },
       {
-        "title": "Motion to Enjoin Congressional Map - Voting Rights Act",
+        "title": "Motion to Enjoin Congressional Map — Added Majority-Black District",
         "difficulty": "hard",
-        "party": "plaintiff",
-        "flavor": "A state with a large, geographically compact Black population draws seven congressional districts but only one district in which Black voters can usually elect their preferred candidate. Plaintiffs satisfy the Gingles preconditions.",
-        "explanation": "Allen v. Milligan reaffirmed Section 2 vote-dilution doctrine and upheld an injunction against Alabama's map on comparable facts.",
-        "citation": "Allen v. Milligan, 599 U.S. 1 (2023); Thornburg v. Gingles, 478 U.S. 30 (1986)",
+        "party": "plaintiffs",
+        "flavor": "After a federal court held that a state's congressional map likely violated Section 2 of the Voting Rights Act, the legislature drew a new map adding a second majority-Black district, deliberately setting its Black voting-age population above 50%. The Section 2 plaintiffs' illustrative maps had used race and did not meet the State's political goals, and their voting analysis did not control for party. Voters who are not Black move to enjoin the new map as a racial gerrymander.",
+        "explanation": "Louisiana v. Callais holds that Section 2 imposes liability only when the evidence supports a strong inference that the State intentionally drew districts to give minority voters less opportunity because of race. Plaintiffs' illustrative maps must be drawn without regard to race and meet all of the State's goals, and their analysis must control for party. Because Section 2 did not require the added district, no compelling interest justified the State's use of race.",
+        "citation": "Louisiana v. Callais, 608 U.S. 85 (2026); Allen v. Milligan, 599 U.S. 1 (2023); Thornburg v. Gingles, 478 U.S. 30 (1986)",
         "correctRuling": "grant",
         "ruling": {
           "grant": "map enjoined",
           "deny": "map upheld"
         },
         "consequence": {
-          "grant": "Map enjoined. The facts track Milligan's Section 2 violation.",
-          "deny": "The map survives despite proof satisfying the framework Milligan reaffirmed."
+          "grant": "Map enjoined. Section 2 did not require the added district, so the race-based map fails strict scrutiny.",
+          "deny": "A map drawn to hit a racial target stands although Section 2, as Callais construes it, did not require it."
         },
         "repEffect": {
           "grant": 12,
@@ -5751,7 +6550,8 @@ const TRACKS = {
         },
         "id": "recentScotus-027",
         "legacyTitles": [
-          "Motion to Enjoin Congressional Map - Voting Rights Act"
+          "Motion to Enjoin Congressional Map - Voting Rights Act",
+          "Motion to Enjoin Congressional Map — Added Majority-Black District"
         ],
         "topic": "elections",
         "jurisdiction": "U.S. federal",
@@ -5760,10 +6560,15 @@ const TRACKS = {
         "ambiguityReason": null,
         "authorities": [
           {
+            "label": "Opinion · 608 U.S. 85",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/608us1r29_n648.pdf"
+          },
+          {
             "label": "Read the opinion",
             "url": "https://www.law.cornell.edu/supremecourt/text/21-1086"
           }
-        ]
+        ],
+        "contentUpdated": "2026-12-04"
       },
       {
         "title": "Motion to Reinstate Legislature's Election Map",
@@ -5872,6 +6677,524 @@ const TRACKS = {
             "url": "https://www.law.cornell.edu/supremecourt/text/22-842"
           }
         ]
+      },
+      {
+        "title": "Motion for Partial Stay — Universal Injunction Scope",
+        "difficulty": "medium",
+        "party": "government",
+        "flavor": "Individual plaintiffs and advocacy organizations sue to block a federal executive order. The district court enters a universal preliminary injunction barring enforcement of the order nationwide against everyone, including nonparties. The government moves for a partial stay limiting the injunction to what is necessary to provide complete relief to the plaintiffs before the court.",
+        "explanation": "Trump v. CASA held that universal injunctions likely exceed the equitable authority Congress gave federal courts in the Judiciary Act of 1789. Injunctive relief must ordinarily be limited to what is needed to give complete relief to each plaintiff with standing, not extended to nonparties.",
+        "citation": "Trump v. CASA, Inc., 606 U.S. 831 (2025)",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "injunction narrowed to plaintiffs",
+          "deny": "universal injunction maintained"
+        },
+        "consequence": {
+          "grant": "The injunction is stayed to the extent it reaches beyond complete relief for the plaintiffs.",
+          "deny": "The nationwide universal injunction remains in effect for all nonparties."
+        },
+        "repEffect": {
+          "grant": 10,
+          "deny": -14
+        },
+        "id": "recentScotus-031",
+        "legacyTitles": [
+          "Motion for Partial Stay — Universal Injunction Scope"
+        ],
+        "topic": "fedcourts",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 606 U.S. 831",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/606us2r66_j426.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Summary Judgment — Title VII Majority-Group Prima Facie Burden",
+        "difficulty": "easy",
+        "party": "employer",
+        "flavor": "A heterosexual employee sues her state employer under Title VII for sexual-orientation discrimination after she is passed over for promotion and demoted. The employer moves for summary judgment solely on the ground that, as a member of a majority group, she failed to prove additional 'background circumstances' showing the employer is the unusual employer that discriminates against the majority.",
+        "explanation": "Ames unanimously rejected the 'background circumstances' rule. Title VII protects 'any individual' and does not impose a heightened prima facie burden on majority-group plaintiffs.",
+        "citation": "Ames v. Ohio Department of Youth Services, 605 U.S. 303 (2025); 42 U.S.C. § 2000e-2(a)(1)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "summary judgment for employer",
+          "deny": "heightened burden rejected"
+        },
+        "consequence": {
+          "grant": "The Title VII claim is dismissed under a heightened majority-group standard Title VII does not contain.",
+          "deny": "Motion denied. The claim proceeds under the ordinary Title VII framework."
+        },
+        "repEffect": {
+          "grant": -12,
+          "deny": 10
+        },
+        "id": "recentScotus-032",
+        "legacyTitles": [
+          "Motion for Summary Judgment — Title VII Majority-Group Prima Facie Burden"
+        ],
+        "topic": "equality",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 605 U.S. 303",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/605us1r39_82o9.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Enjoin Divest-or-Ban Law — Foreign-Adversary Social Platform",
+        "difficulty": "medium",
+        "party": "platform",
+        "flavor": "Congress enacts a statute barring U.S. hosting and distribution of a widely used social-media application unless its parent company divests from foreign-adversary control, citing the national-security risk of foreign data collection. The platform moves to enjoin enforcement under the First Amendment, arguing that singling out the app triggers strict scrutiny.",
+        "explanation": "In TikTok v. Garland, the Court assumed the First Amendment applied, treated the challenged provisions as content-neutral, and upheld them under intermediate scrutiny: they serve the important interest in preventing a foreign adversary's collection of Americans' data and do not burden substantially more speech than necessary.",
+        "citation": "TikTok Inc. v. Garland, 604 U.S. 56 (2025)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "statute enjoined",
+          "deny": "statute upheld"
+        },
+        "consequence": {
+          "grant": "Enforcement of the divest-or-ban statute is blocked on First Amendment grounds.",
+          "deny": "Injunction denied. The divestiture requirement takes effect."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 11
+        },
+        "id": "recentScotus-033",
+        "legacyTitles": [
+          "Motion to Enjoin Divest-or-Ban Law — Foreign-Adversary Social Platform"
+        ],
+        "topic": "firstA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 604 U.S. 56",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/604us1r07_k536.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Summary Judgment — NEPA Scope of Indirect Environmental Effects",
+        "difficulty": "hard",
+        "party": "agency",
+        "flavor": "A federal board approves an 88-mile rail line after preparing an environmental impact statement covering the railway's construction and operation. Challengers sue under NEPA because the board did not analyze the environmental effects of separate upstream oil drilling and downstream refining that it does not regulate. The board moves for summary judgment upholding its NEPA review.",
+        "explanation": "Seven County held that courts must give agencies substantial deference on the scope of NEPA review, and that NEPA does not require an agency to analyze the effects of separate upstream or downstream projects outside its authority.",
+        "citation": "Seven County Infrastructure Coalition v. Eagle County, 605 U.S. 168 (2025); 42 U.S.C. § 4332",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "NEPA review upheld",
+          "deny": "approval vacated for broader review"
+        },
+        "consequence": {
+          "grant": "Summary judgment for the board; the rail-line approval stands.",
+          "deny": "The approval is set aside pending analysis of separate projects the board does not regulate."
+        },
+        "repEffect": {
+          "grant": 13,
+          "deny": -16
+        },
+        "id": "recentScotus-034",
+        "legacyTitles": [
+          "Motion for Summary Judgment — NEPA Scope of Indirect Environmental Effects"
+        ],
+        "topic": "admin",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 605 U.S. 168",
+            "url": "https://www.supremecourt.gov/opinions/24pdf/605us1r34_b8cf.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Preliminary Injunction — Birthright Citizenship Order",
+        "difficulty": "easy",
+        "party": "plaintiffs",
+        "flavor": "An executive order declares that children born in the United States to parents who are unlawfully or only temporarily present are not 'subject to the jurisdiction' of the United States and so are not citizens at birth. Parents of children who would be denied citizenship sue under the Fourteenth Amendment and move for a preliminary injunction against enforcing the order.",
+        "explanation": "Trump v. Barbara held that children born in the United States to parents unlawfully or temporarily present are 'subject to the jurisdiction' of the United States and are citizens at birth under the Citizenship Clause. The Clause adopted the common-law rule of birthright citizenship, with only narrow exceptions such as children of foreign diplomats.",
+        "citation": "Trump v. Barbara, 609 U.S. 719 (2026); U.S. Const. amend. XIV, § 1",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "order enjoined",
+          "deny": "order enforced"
+        },
+        "consequence": {
+          "grant": "Injunction granted. Children born here to parents unlawfully or temporarily present are citizens at birth.",
+          "deny": "Children born on U.S. soil are denied citizenship the Fourteenth Amendment guarantees."
+        },
+        "repEffect": {
+          "grant": 10,
+          "deny": -12
+        },
+        "id": "recentScotus-035",
+        "legacyTitles": [
+          "Motion for Preliminary Injunction — Birthright Citizenship Order"
+        ],
+        "topic": "other",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 719",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Enjoin Counting of Ballots Received After Election Day",
+        "difficulty": "easy",
+        "party": "plaintiffs",
+        "flavor": "A state counts mail ballots in federal elections if they are postmarked by election day and received up to five days afterward. A national party committee sues, arguing that the federal statutes setting the day of the election require every ballot to be received by election day, and moves to enjoin counting the late-arriving ballots.",
+        "explanation": "Watson v. RNC held that the federal election-day statutes govern when votes are cast, not when ballots must be received. An election is the electorate's choice, which is complete when voting ends; ballot-receipt deadlines are left to state law.",
+        "citation": "Watson v. Republican National Committee, 609 U.S. 672 (2026); 2 U.S.C. §§ 1, 7; 3 U.S.C. § 1",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "late ballots excluded",
+          "deny": "late ballots counted"
+        },
+        "consequence": {
+          "grant": "Timely cast ballots are thrown out under a receipt deadline federal law does not impose.",
+          "deny": "Motion denied. Federal law fixes the day of voting, not the deadline for receiving ballots."
+        },
+        "repEffect": {
+          "grant": -12,
+          "deny": 10
+        },
+        "id": "recentScotus-036",
+        "legacyTitles": [
+          "Motion to Enjoin Counting of Ballots Received After Election Day"
+        ],
+        "topic": "elections",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 672",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r65_g314.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Summary Judgment — Emergency-Powers Tariffs",
+        "difficulty": "medium",
+        "party": "importers",
+        "flavor": "Citing national emergencies over drug trafficking and trade deficits, the President imposes broad tariffs on imports from most countries under the International Emergency Economic Powers Act, which authorizes the President to 'regulate . . . importation.' Small-business importers sue in the Court of International Trade and move for summary judgment that IEEPA does not authorize the tariffs.",
+        "explanation": "Learning Resources v. Trump held that IEEPA does not authorize the President to impose tariffs. The Constitution gives Congress the power to lay duties, the government conceded the President has no inherent peacetime tariff power, and IEEPA's authority to 'regulate . . . importation' does not include imposing tariffs.",
+        "citation": "Learning Resources, Inc. v. Trump, 607 U.S. 229 (2026); U.S. Const. art. I, § 8, cl. 1",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "tariffs unauthorized",
+          "deny": "tariffs upheld"
+        },
+        "consequence": {
+          "grant": "Summary judgment for the importers. IEEPA does not authorize the tariffs.",
+          "deny": "Tariffs stand on a reading of 'regulate importation' that hands the President Congress's taxing power."
+        },
+        "repEffect": {
+          "grant": 12,
+          "deny": -14
+        },
+        "id": "recentScotus-037",
+        "legacyTitles": [
+          "Motion for Summary Judgment — Emergency-Powers Tariffs"
+        ],
+        "topic": "admin",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 607 U.S. 229",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/607us2r12_8nj9.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Preliminary Injunction — Girls' School Sports Eligibility",
+        "difficulty": "medium",
+        "party": "student",
+        "flavor": "A state law limits girls' and women's school sports teams to students who are biologically female. A transgender girl who has taken puberty blockers wants to compete on her school's girls' team and moves for a preliminary injunction, arguing the law violates Title IX and the Equal Protection Clause.",
+        "explanation": "West Virginia v. B.P.J. held that 'sex' in Title IX means biological sex, so schools may maintain teams separated by biological sex. Under the Equal Protection Clause, limiting girls' teams to biological females is substantially related to the important interests in safety and competitive fairness, and states need not assess each student individually.",
+        "citation": "West Virginia v. B.P.J., 609 U.S. 958 (2026); 20 U.S.C. § 1681(a); United States v. Skrmetti, 605 U.S. 495 (2025)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "law enjoined",
+          "deny": "law upheld"
+        },
+        "consequence": {
+          "grant": "The law is enjoined on Title IX and equal-protection theories the Supreme Court rejected.",
+          "deny": "Motion denied. Title IX and equal protection permit girls' teams limited to biological females."
+        },
+        "repEffect": {
+          "grant": -12,
+          "deny": 10
+        },
+        "id": "recentScotus-038",
+        "legacyTitles": [
+          "Motion for Preliminary Injunction — Girls' School Sports Eligibility"
+        ],
+        "topic": "equality",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 958",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r68_hgci.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Dismiss Indictment — Gun Possession by Marijuana User",
+        "difficulty": "hard",
+        "party": "defendant",
+        "flavor": "Agents searching defendant's family home found a handgun and some marijuana. Defendant cooperated, surrendered the gun, and said he used marijuana about every other day. There is no evidence he was ever intoxicated while armed or that his drug use made him dangerous. Based solely on that admitted use, he is indicted under 18 U.S.C. § 922(g)(3) for possessing a gun while an unlawful drug user, and moves to dismiss as applied under the Second Amendment.",
+        "explanation": "United States v. Hemani held this prosecution inconsistent with the Second Amendment. The government's analogues — habitual-drunkard laws — reached people so often intoxicated they could not manage their affairs, served different purposes, and usually required some process first; § 922(g)(3) disarms regular users automatically. The ruling is narrow and does not address addicts, people presently intoxicated, or proof of individual danger.",
+        "citation": "United States v. Hemani, 608 U.S. 772 (2026); New York State Rifle & Pistol Ass'n v. Bruen, 597 U.S. 1 (2022); United States v. Rahimi, 602 U.S. 680 (2024)",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "indictment dismissed",
+          "deny": "prosecution proceeds"
+        },
+        "consequence": {
+          "grant": "Indictment dismissed. History does not support disarming a person based on regular drug use alone.",
+          "deny": "A nonviolent drug user is prosecuted for keeping a gun at home on an analogy history does not support."
+        },
+        "repEffect": {
+          "grant": 12,
+          "deny": -14
+        },
+        "id": "recentScotus-039",
+        "legacyTitles": [
+          "Motion to Dismiss Indictment — Gun Possession by Marijuana User"
+        ],
+        "topic": "secondA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 608 U.S. 772",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/608us2r51_k4lo.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Summary Judgment — Party Coordinated-Spending Limits",
+        "difficulty": "hard",
+        "party": "party committees",
+        "flavor": "Federal law caps how much a political party may spend on campaign activity in coordination with its own candidates. Party committees and a candidate challenge the caps under the First Amendment and move for summary judgment. The government defends the caps as preventing donors from evading the limits on contributions to candidates by routing money through parties.",
+        "explanation": "NRSC v. FEC held that FECA's coordinated-expenditure limits on parties violate the First Amendment. Under the rigorous 'closely drawn' standard, the only permissible interest is preventing quid pro quo corruption or its appearance, and the limits are not narrowly tailored given less speech-restrictive tools such as earmarking and disclosure laws.",
+        "citation": "National Republican Senatorial Committee v. FEC, 609 U.S. 908 (2026); 52 U.S.C. § 30116(d)",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "limits struck",
+          "deny": "limits upheld"
+        },
+        "consequence": {
+          "grant": "Summary judgment granted. The coordinated-spending caps are not closely drawn to preventing quid pro quo corruption.",
+          "deny": "Parties remain limited in coordinating with their own candidates under caps the Court has held unconstitutional."
+        },
+        "repEffect": {
+          "grant": 12,
+          "deny": -14
+        },
+        "id": "recentScotus-040",
+        "legacyTitles": [
+          "Motion for Summary Judgment — Party Coordinated-Spending Limits"
+        ],
+        "topic": "elections",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 908",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r67_g3bi.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Summary Judgment — Reinstatement of FTC Commissioner",
+        "difficulty": "hard",
+        "party": "commissioner",
+        "flavor": "The President removes a Federal Trade Commissioner without citing any of the statutory causes — inefficiency, neglect of duty, or malfeasance — saying only that her continued service is inconsistent with his administration's priorities. She sues for reinstatement and moves for summary judgment, relying on Humphrey's Executor.",
+        "explanation": "Trump v. Slaughter held that the FTC's for-cause removal protection violates the separation of powers. The executive power belongs to the President, and officers who exercise it must be removable by him at will; to the extent anything remained of Humphrey's Executor, the Court overruled it.",
+        "citation": "Trump v. Slaughter, 609 U.S. 422 (2026); U.S. Const. art. II, §§ 1, 3",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "commissioner reinstated",
+          "deny": "removal upheld"
+        },
+        "consequence": {
+          "grant": "A commissioner is reinstated under a removal restriction the Court has held unconstitutional.",
+          "deny": "Motion denied. The President may remove FTC commissioners at will."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 12
+        },
+        "id": "recentScotus-041",
+        "legacyTitles": [
+          "Motion for Summary Judgment — Reinstatement of FTC Commissioner"
+        ],
+        "topic": "fedPower",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 422",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r62_g314.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion in Limine — Two Hours of Google Location History",
+        "difficulty": "hard",
+        "party": "government",
+        "flavor": "Investigating a bank robbery, police used a geofence warrant to obtain from Google the Location History of phones near the bank during a two-hour window, identifying defendant. The government moves in limine for a ruling that acquiring the data was not a Fourth Amendment search at all, arguing that defendant voluntarily shared it with Google and that two hours of data is too little to implicate privacy.",
+        "explanation": "Chatrie v. United States held that acquiring a person's cell-phone location history is a Fourth Amendment search. Under Carpenter, people have a reasonable expectation of privacy in their location information; Location History is even more precise and personal than cell-site records, and even short-term monitoring can reveal private details.",
+        "citation": "Chatrie v. United States, 609 U.S. 605 (2026); Carpenter v. United States, 585 U.S. 296 (2018)",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "no search found",
+          "deny": "search found"
+        },
+        "consequence": {
+          "grant": "Police acquisition of personal location history is treated as no search at all.",
+          "deny": "Motion denied. Obtaining Location History is a search; whether the warrant was valid is a separate question."
+        },
+        "repEffect": {
+          "grant": -14,
+          "deny": 12
+        },
+        "id": "recentScotus-042",
+        "legacyTitles": [
+          "Motion in Limine — Two Hours of Google Location History"
+        ],
+        "topic": "other",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 605",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r64_7mio.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion to Stay Injunction — Removal of Federal Reserve Governor",
+        "difficulty": "hard",
+        "party": "government",
+        "flavor": "The President purports to fire a member of the Federal Reserve Board of Governors 'for cause' based on unproven accusations, without giving her notice of the charges or an opportunity to respond. A district court preliminarily enjoins her removal. The government moves to stay the injunction, arguing that the President's cause determination is unreviewable and that courts cannot order an officer kept in place pending litigation.",
+        "explanation": "Trump v. Cook denied the stay. A Governor's for-cause protection is consistent with the Constitution, courts may review whether cause exists, and equity may protect an incumbent pending litigation. Deciding on statutory grounds, the Court held that a fixed-term officer removable only for cause is entitled to notice and some opportunity to respond before removal; it did not reach the constitutional due-process claim.",
+        "citation": "Trump v. Cook, 609 U.S. 528 (2026); 12 U.S.C. § 242",
+        "correctRuling": "deny",
+        "ruling": {
+          "grant": "injunction stayed; removal takes effect",
+          "deny": "stay denied; governor remains"
+        },
+        "consequence": {
+          "grant": "The Governor is removed pending appeal despite receiving no notice or chance to respond.",
+          "deny": "Stay denied. The Governor remains in office while her removal challenge proceeds."
+        },
+        "repEffect": {
+          "grant": -16,
+          "deny": 13
+        },
+        "id": "recentScotus-043",
+        "legacyTitles": [
+          "Motion to Stay Injunction — Removal of Federal Reserve Governor"
+        ],
+        "topic": "fedPower",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 609 U.S. 528",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r63_e2pg.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
+      },
+      {
+        "title": "Motion for Preliminary Injunction — Talk-Therapy Viewpoint Restriction",
+        "difficulty": "medium",
+        "party": "counselor",
+        "flavor": "A state bars licensed counselors from providing therapy to minors that attempts to change their sexual orientation or gender identity, while expressly permitting counseling that supports identity exploration or gender transition. A counselor whose practice consists only of voluntary talk therapy moves for a preliminary injunction under the First Amendment. The state defends the law solely as a regulation of professional conduct subject to rational-basis review.",
+        "explanation": "Chiles v. Salazar held that applying such a law to talk therapy regulates speech based on viewpoint, not professional conduct, and that courts must apply rigorous First Amendment scrutiny rather than rational-basis review. Viewpoint discrimination almost never survives that scrutiny, and the state has offered no other justification, so the counselor is likely to succeed.",
+        "citation": "Chiles v. Salazar, 607 U.S. 627 (2026); U.S. Const. amend. I",
+        "correctRuling": "grant",
+        "ruling": {
+          "grant": "enforcement enjoined as applied",
+          "deny": "ban enforced against talk therapy"
+        },
+        "consequence": {
+          "grant": "Enforcement against the counselor's talk therapy is preliminarily enjoined.",
+          "deny": "A viewpoint-based restriction on counseling speech is upheld under rational-basis review the Court rejected."
+        },
+        "repEffect": {
+          "grant": 11,
+          "deny": -14
+        },
+        "id": "recentScotus-044",
+        "legacyTitles": [
+          "Motion for Preliminary Injunction — Talk-Therapy Viewpoint Restriction"
+        ],
+        "topic": "firstA",
+        "jurisdiction": "U.S. federal",
+        "lastReviewed": null,
+        "ambiguous": false,
+        "ambiguityReason": null,
+        "authorities": [
+          {
+            "label": "Opinion · 607 U.S. 627",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/607us2r24_4315.pdf"
+          }
+        ],
+        "contentUpdated": "2026-12-04"
       }
     ]
   },
